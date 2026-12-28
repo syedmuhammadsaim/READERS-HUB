@@ -31,7 +31,7 @@
                 <div class="col-lg-6 col-md-6 col-sm-12">
                     <div class="copyright">
                         <div class="copy__right__inner text-start">
-                            <p>&copy; 2024, All Rights Reserved. Made with <i class="fa fa-heart text-danger"></i> by <a
+                            <p>&copy; 2024, All Rights Reserved. by <a
                                     href="Admin/index.php" target="_blank">Dev Dynasty</a></p>
                         </div>
                     </div>
