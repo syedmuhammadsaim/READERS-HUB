@@ -5,7 +5,7 @@ require __DIR__ . '/vendor/autoload.php';
 $client = new Google\Client;
 $client->setClientId("626289507202-0nrt0q9ak03houmipe16e6l9cmhl4h8i.apps.googleusercontent.com");
 $client->setClientSecret("YOUR_GOOGLE_CLIENT_SECRET");
-$client->setRedirectUri("http://localhost/Arsalan%20php/E-Project%20Books/redirect.php");
+$client->setRedirectUri("http://localhost/READERS-HUB/redirect.php");
 if(isset($_GET['code'])){
     $token = $client->fetchAccessTokenWithAuthCode($_GET['code']);
     $client->setAccessToken($token['access_token']);

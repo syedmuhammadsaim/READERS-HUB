@@ -912,7 +912,7 @@ if (isset($_POST['order_name'])) {
         $select = mysqli_query(connection(), "select * from orders where user_id='" . $_SESSION['user'] . "' order by id desc limit 1");
         $data = mysqli_fetch_assoc($select);
         $order_id = $data['id'];
-        $confirmOrderUrl = "http://localhost/Arsalan%20php/E-Project%20Books/code.php?orderconfirmation=$order_id";
+        $confirmOrderUrl = "http://localhost/READERS-HUB/code.php?orderconfirmation=$order_id";
         try {
           //Server settings
           $mail->SMTPDebug = SMTP::DEBUG_SERVER;                      //Enable verbose debug output
