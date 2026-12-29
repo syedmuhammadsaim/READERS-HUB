@@ -48,8 +48,6 @@ $url = $client->createAuthUrl();
 								<div class="border p-4 rounded">
 									<div class="text-center">
 										<h3 class="">Sign in</h3>
-										<p>Don't have an account yet? <a href="user_signup.php">Sign up here</a>
-										</p>
 									</div>
 
 									<div class="errors_ajax"></div>
@@ -90,6 +88,7 @@ $url = $client->createAuthUrl();
 											</span>
 										</a>
 									</div>
+									<p class="text-center mt-3">Don't have an account yet? <a href="user_signup.php">Sign up here</a></p>
 								</div>
 							</div>
 						</div>
