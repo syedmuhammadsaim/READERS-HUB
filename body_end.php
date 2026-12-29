@@ -3,9 +3,8 @@
     <div style="max-width:1100px; margin:0 auto; padding:36px 20px 24px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px;">
         <div style="display:flex; align-items:center; gap:14px;">
             <a href="index.php">
-                <img src="Images/main_images/<?php echo $main['logo'] ?>" alt="logo" style="width:64px; height:64px; object-fit:cover; border-radius:50%; background:#fff; border:2px solid #d9a05b;">
+                <img src="Images/main_images/<?php echo $main['logo'] ?>" alt="READERS-HUB" style="width:120px; height:auto; display:block;">
             </a>
-            <span style="font-size:22px; font-weight:700; letter-spacing:1.5px; color:#fff;">READERS<span style="color:#d9a05b;">-</span>HUB</span>
         </div>
         <ul style="list-style:none; display:flex; flex-wrap:wrap; gap:28px; margin:0; padding:0;">
             <li><a href="index.php" style="color:#e8ddd3; text-decoration:none; font-size:15px;">Home</a></li>
