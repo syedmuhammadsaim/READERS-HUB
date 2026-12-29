@@ -139,153 +139,151 @@ include 'footer.php';
     var category = urlParams.get('category');
     var price = urlParams.get('price');
     var sortBy = urlParams.get('sort_by');
-    $('.pagination_page').twbsPagination({
-        totalPages: <?php echo $total_pages; ?>,
-        visiblePages: 6,
-        startPage: 1,
+    var totalPages = <?php echo (int) $total_pages; ?>;
+    var lastLoadedPage = null;
 
-        currentPage: 1,
-        next: 'Next',
-        prev: 'Prev',
-        onPageClick: function(event, page) {
-            if (category && price) {
-                $.ajax({
-                    url: 'code.php',
-                    type: 'POST',
-                    data: {
-                        filter_cat_price1: price,
-                        filter_page_cat1: page,
-                        filter_shop_cat1: category
-                    },
-                    success: function(data) {
-                        $('.AllShopData1').html(data);
-                    }
-                });
-                $.ajax({
-                    url: 'code.php',
-                    type: 'POST',
-                    data: {
-                        filter_cat_price2: price,
-                        filter_page_cat2: page,
-                        filter_shop_cat2: category
-                    },
-                    success: function(data) {
-
-
-                        $('.AllShopData2').html(data);
-
-                    }
-                });
-            } else if (price) {
-                $.ajax({
-                    url: 'code.php',
-                    type: 'POST',
-                    data: {
-                        filter_price1: price,
-                        filter_page1: page
-                    },
-                    success: function(data) {
-
-
-                        $('.AllShopData1').html(data);
-                    }
-                });
-                $.ajax({
-                    url: 'code.php',
-                    type: 'POST',
-                    data: {
-                        filter_price2: price,
-                        filter_page2: page
-                    },
-                    success: function(data) {
-
-
-                        $('.AllShopData2').html(data);
-
-                    }
-                });
-            } else if (category) {
-                $.ajax({
-                    url: 'code.php',
-                    type: 'POST',
-                    data: {
-                        shop_page_cat1: page,
-                        shop_category1: category
-                    },
-                    success: function(data) {
-
-
-                        $('.AllShopData1').html(data);
-                    }
-                });
-                $.ajax({
-                    url: 'code.php',
-                    type: 'POST',
-                    data: {
-                        shop_page_cat2: page,
-                        shop_category2: category
-                    },
-                    success: function(data) {
-
-
-                        $('.AllShopData2').html(data);
-                    }
-                });
-            } else if (sortBy) {
-                $.ajax({
-                    url: 'code.php',
-                    type: 'POST',
-                    data: {
-                        sort_by1: sortBy,
-                        sort_page1: page
-                    },
-                    success: function(data) {
-                        $('.AllShopData1').html(data);
-                    }
-                });
-                $.ajax({
-                    url: 'code.php',
-                    type: 'POST',
-                    data: {
-                        sort_by2: sortBy,
-                        sort_page2: page
-                    },
-                    success: function(data) {
-                        $('.AllShopData2').html(data);
-                    }
-                });
-            } else {
-                $.ajax({
-                    url: 'code.php',
-                    type: 'POST',
-                    data: {
-                        shop_page1: page
-                    },
-                    success: function(data) {
-
-
-                        $('.AllShopData1').html(data);
-                    }
-                });
-                $.ajax({
-                    url: 'code.php',
-                    type: 'POST',
-                    data: {
-                        shop_page2: page
-                    },
-                    success: function(data) {
-
-
-                        $('.AllShopData2').html(data);
-                    }
-                });
-            }
-
-
-
+    function loadShopPage(page) {
+        if (lastLoadedPage === page) {
+            return;
         }
+        lastLoadedPage = page;
+        if (category && price) {
+            $.ajax({
+                url: 'code.php',
+                type: 'POST',
+                data: {
+                    filter_cat_price1: price,
+                    filter_page_cat1: page,
+                    filter_shop_cat1: category
+                },
+                success: function(data) {
+                    $('.AllShopData1').html(data);
+                }
+            });
+            $.ajax({
+                url: 'code.php',
+                type: 'POST',
+                data: {
+                    filter_cat_price2: price,
+                    filter_page_cat2: page,
+                    filter_shop_cat2: category
+                },
+                success: function(data) {
+                    $('.AllShopData2').html(data);
+                }
+            });
+        } else if (price) {
+            $.ajax({
+                url: 'code.php',
+                type: 'POST',
+                data: {
+                    filter_price1: price,
+                    filter_page1: page
+                },
+                success: function(data) {
+                    $('.AllShopData1').html(data);
+                }
+            });
+            $.ajax({
+                url: 'code.php',
+                type: 'POST',
+                data: {
+                    filter_price2: price,
+                    filter_page2: page
+                },
+                success: function(data) {
+                    $('.AllShopData2').html(data);
+                }
+            });
+        } else if (category) {
+            $.ajax({
+                url: 'code.php',
+                type: 'POST',
+                data: {
+                    shop_page_cat1: page,
+                    shop_category1: category
+                },
+                success: function(data) {
+                    $('.AllShopData1').html(data);
+                }
+            });
+            $.ajax({
+                url: 'code.php',
+                type: 'POST',
+                data: {
+                    shop_page_cat2: page,
+                    shop_category2: category
+                },
+                success: function(data) {
+                    $('.AllShopData2').html(data);
+                }
+            });
+        } else if (sortBy) {
+            $.ajax({
+                url: 'code.php',
+                type: 'POST',
+                data: {
+                    sort_by1: sortBy,
+                    sort_page1: page
+                },
+                success: function(data) {
+                    $('.AllShopData1').html(data);
+                }
+            });
+            $.ajax({
+                url: 'code.php',
+                type: 'POST',
+                data: {
+                    sort_by2: sortBy,
+                    sort_page2: page
+                },
+                success: function(data) {
+                    $('.AllShopData2').html(data);
+                }
+            });
+        } else {
+            $.ajax({
+                url: 'code.php',
+                type: 'POST',
+                data: {
+                    shop_page1: page
+                },
+                success: function(data) {
+                    $('.AllShopData1').html(data);
+                }
+            });
+            $.ajax({
+                url: 'code.php',
+                type: 'POST',
+                data: {
+                    shop_page2: page
+                },
+                success: function(data) {
+                    $('.AllShopData2').html(data);
+                }
+            });
+        }
+    }
 
+    // Always load page 1, even when there is only one page of results
+    $(function() {
+        loadShopPage(1);
     });
+
+    if (totalPages > 1) {
+        $('.pagination_page').twbsPagination({
+            totalPages: totalPages,
+            visiblePages: 6,
+            startPage: 1,
+            currentPage: 1,
+            next: 'Next',
+            prev: 'Prev',
+            onPageClick: function(event, page) {
+                loadShopPage(page);
+            }
+        });
+    }
+
     $('.filter_btn').on('click', function() {
         var price = $('#p_filter').val();
         var currentUrl = window.location.href;
@@ -297,7 +295,6 @@ include 'footer.php';
         var newParam = 'price=' + price; // Replace with your desired parameter
 
         // Add the parameter to the URL
-
         if (currentUrl.indexOf('?price') !== -1 || currentUrl.indexOf('&price') !== -1) {
             // delete params price
             currentUrl = currentUrl.replace(/&price=[^&]*/g, '');
@@ -312,7 +309,6 @@ include 'footer.php';
         } else {
             currentUrl += '?' + newParam;
         }
-
 
         // Redirect to the new URL
         window.location.href = currentUrl;
