@@ -71,13 +71,6 @@ include 'body_start.php'; ?>
                             </div>
                         </div>
 
-                        <div class="single__address">
-                            <i class="icon-globe icons"></i>
-                            <div class="content">
-                                <span>website address:</span>
-                                <p><?php echo $main['website_link']; ?></p>
-                            </div>
-                        </div>
 
                     </div>
                 </div>
