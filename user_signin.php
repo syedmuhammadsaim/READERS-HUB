@@ -89,6 +89,7 @@ $url = $client->createAuthUrl();
 										</a>
 									</div>
 									<p class="text-center mt-3">Don't have an account yet? <a href="user_signup.php">Sign up here</a></p>
+									<p class="text-center mt-2"><a href="index.php">Back to Home</a></p>
 								</div>
 							</div>
 						</div>
