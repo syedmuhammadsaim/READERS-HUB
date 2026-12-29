@@ -143,7 +143,7 @@ include 'footer.php';
         totalPages: <?php echo $total_pages; ?>,
         visiblePages: 6,
         startPage: 1,
-        hideOnlyOnePage: true,
+
         currentPage: 1,
         next: 'Next',
         prev: 'Prev',
