@@ -9,11 +9,8 @@ include 'body_start.php';
         <div class="row">
             <div class="col-lg-12">
                 <div class="wn_checkout_wrap">
-                    <div class="checkout_info">
-                        <span>Payment should be made in advance and receipt should be provided on Whatsapp +92 9999999999</span>
-                    </div>
-                    <div class="checkout_info">
-                        <span>Email will be send to your email address for order confirmation and will be only valid for 30 minutes</span>
+                    <div class="checkout_info text-center">
+                        <h3 style="color:#b5653a; font-weight:600;">Checkout</h3>
                     </div>
 
                 </div>
@@ -124,22 +121,6 @@ include 'body_start.php';
                     </ul>
                 </div>
                 <div id="accordion" class="checkout_accordion mt--30" role="tablist">
-                    <div class="payment">
-                        <div class="che__header" role="tab" id="headingOne">
-                            <a class="checkout__title" data-bs-toggle="collapse" href="#collapseOne"
-                                aria-expanded="true" aria-controls="collapseOne">
-                                <span class="me-2">Direct Bank Transfer</span> <img src="images/icons/payment.png" alt="payment images">
-                            </a>
-                        </div>
-                        <div id="collapseOne" class="collapse show" role="tabpanel" aria-labelledby="headingOne"
-                            data-bs-parent="#accordion">
-                            <div class="payment-body">Make your payment directly into our bank account. Please
-                                use your Order ID as the payment reference. Your order won’t be shipped until
-                                the funds have cleared in our account.
-                                <p class="mt-2 fw-bold">IBAN Number : PK36SCBL0000001123456702</p>
-                            </div>
-                        </div>
-                    </div>
                     <div class="payment">
                         <div class="che__header" role="tab" id="headingTwo">
                             <a class="collapsed checkout__title" data-bs-toggle="collapse" href="#collapseTwo"

@@ -9,7 +9,7 @@ include 'body_start.php';
     if (isset($_SESSION['user'])) {
     ?>
         <div class="container">
-            <h3 class="mb-4" style="color:#b5653a; font-weight:600;">My Wishlist</h3>
+            <h3 class="mb-4 text-center" style="color:#b5653a; font-weight:600;">Wishlist</h3>
             <div class="row">
                 <div class="col-md-12 col-sm-12 ol-lg-12">
                     <div class="table-content wnro__table table-responsive">
