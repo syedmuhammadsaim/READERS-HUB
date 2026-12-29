@@ -19,14 +19,14 @@ try {
     $mail->isSMTP();                                            //Send using SMTP
     $mail->Host       = 'smtp.gmail.com';                     //Set the SMTP server to send through
     $mail->SMTPAuth   = true;                                   //Enable SMTP authentication
-    $mail->Username   = 'mohammadarsalanwarsi@gmail.com';                     //SMTP username
-    $mail->Password   = 'meyj xqak gmay nxcr';                               //SMTP password
+    $mail->Username   = 'readershub@gmail.com';                     //SMTP username
+    $mail->Password   = 'YOUR_GMAIL_APP_PASSWORD';                               //SMTP password
     $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;            //Enable implicit TLS encryption
     $mail->Port       = 465;                                    //TCP port to connect to; use 587 if you have set `SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS`
 
     //Recipients
-    $mail->setFrom('mohammadarsalanwarsi@gmail.com', 'E-SHELF');
-    $mail->addAddress('mohammadarsalanwarsi@gmail.com', 'Joe User');     //Add a recipient
+    $mail->setFrom('readershub@gmail.com', 'READERS-HUB');
+    $mail->addAddress('readershub@gmail.com', 'Joe User');     //Add a recipient
     //Content
     $mail->isHTML(true);                                  //Set email format to HTML
     $mail->Subject = 'Here is the subject';

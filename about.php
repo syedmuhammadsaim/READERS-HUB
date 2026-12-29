@@ -262,8 +262,8 @@ margin-bottom: 20px;
                     claram, anteposuerit litterarum formas humanitatis per seacula quarta decima et quinta
                     decima. Eodem modo typi, qui nunc nobis videntur parum clari, fiant sollemnes in
                     futurum.</p>
-                <strong>London Address</strong>
-                <p>34 Parer Place via Musk Avenue Kelvin Grove, QLD, 4059</p>
+                <strong>Karachi Address</strong>
+                <p>Gulistan-e-Johar, Karachi, Pakistan</p>
             </div>
         </div>
     </div>

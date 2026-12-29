@@ -539,7 +539,7 @@ CREATE TABLE `website` (
 --
 
 INSERT INTO `website` (`id`, `name`, `logo`, `email`, `phone`, `address`, `info`, `website_link`, `facebook`, `instagram`, `whatsapp`) VALUES
-(1, 'READERS-HUB', 'logo.png', 'mohammadarsalanwarsi@gmail.com', '03150207265', 'Gulistan E Johar', 'asdasdasd', 'www.info.com', 'www.fb.com', 'www.insta.com', '03150207265');
+(1, 'READERS-HUB', 'logo.png', 'readershub@gmail.com', '03150207265', 'Gulistan-e-Johar, Karachi, Pakistan', 'Online bookstore in Karachi, Pakistan. Discover books, join events, and enjoy reading with us.', 'www.readershub.com', 'www.facebook.com/readershub', 'www.instagram.com/readershub', '03150207265');
 
 --
 -- Indexes for dumped tables

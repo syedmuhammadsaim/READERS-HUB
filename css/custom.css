@@ -134,6 +134,31 @@
     padding-left: 14px;
 }
 
+/* Footer: remove white space below footer */
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: #fff;
+}
+
+#wrapper {
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+}
+
+#wn__footer {
+    margin-top: auto !important;
+}
+
 /* Search popup: compact search bar */
 .minisearch .field__search {
     max-width: 360px;

@@ -80,13 +80,13 @@ if (isset($_POST['forgot_email'])) {
       $mail->isSMTP();                                            //Send using SMTP
       $mail->Host       = 'smtp.gmail.com';                     //Set the SMTP server to send through
       $mail->SMTPAuth   = true;                                   //Enable SMTP authentication
-      $mail->Username   = 'mohammadarsalanwarsi@gmail.com';                     //SMTP username
+      $mail->Username   = 'readershub@gmail.com';                     //SMTP username
       $mail->Password   = 'YOUR_GMAIL_APP_PASSWORD';                               //SMTP password
       $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;            //Enable implicit TLS encryption
       $mail->Port       = 465;                                    //TCP port to connect to; use 587 if you have set `SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS`
 
       //Recipients
-      $mail->setFrom('mohammadarsalanwarsi@gmail.com', 'E-SHELF');
+      $mail->setFrom('readershub@gmail.com', 'READERS-HUB');
       $mail->addAddress("$email");     //Add a recipient
       //Content
       $mail->isHTML(true);                                  //Set email format to HTML
@@ -163,7 +163,7 @@ if (isset($_POST['forgot_email'])) {
       <p>Please enter this code to Change your password.</p>
     </div>
     <div class='footer'>
-      <p>&copy; E-SHELF</p>
+      <p>&copy; READERS-HUB</p>
     </div>
   </div>
 </body>
@@ -924,13 +924,13 @@ if (isset($_POST['order_name'])) {
           $mail->isSMTP();                                            //Send using SMTP
           $mail->Host       = 'smtp.gmail.com';                     //Set the SMTP server to send through
           $mail->SMTPAuth   = true;                                   //Enable SMTP authentication
-          $mail->Username   = 'mohammadarsalanwarsi@gmail.com';                     //SMTP username
+          $mail->Username   = 'readershub@gmail.com';                     //SMTP username
           $mail->Password   = 'YOUR_GMAIL_APP_PASSWORD';                               //SMTP password
           $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;            //Enable implicit TLS encryption
           $mail->Port       = 465;                                    //TCP port to connect to; use 587 if you have set `SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS`
 
           //Recipients
-          $mail->setFrom('mohammadarsalanwarsi@gmail.com', 'E-SHELF');
+          $mail->setFrom('readershub@gmail.com', 'READERS-HUB');
           $mail->addAddress("$order_email");     //Add a recipient
           //Content
           $mail->isHTML(true);                                  //Set email format to HTML
@@ -1031,7 +1031,7 @@ if (isset($_POST['order_name'])) {
             </div>
             <div class='footer'>
                 <p>Thank you for shopping with us!</p>
-                <p>Best regards, <br>E-SHELF</p>
+                <p>Best regards, <br>READERS-HUB</p>
                 <p><a href='https://www.example.com'>Visit our website</a></p>
             </div>
         </div>
@@ -1091,18 +1091,18 @@ if (isset($_GET['orderconfirmation'])) {
 //     $mail->isSMTP();                                            //Send using SMTP
 //     $mail->Host       = 'smtp.gmail.com';                     //Set the SMTP server to send through
 //     $mail->SMTPAuth   = true;                                   //Enable SMTP authentication
-//     $mail->Username   = 'mohammadarsalanwarsi@gmail.com';                     //SMTP username
+//     $mail->Username   = 'readershub@gmail.com';                     //SMTP username
 //     $mail->Password   = 'YOUR_GMAIL_APP_PASSWORD';                               //SMTP password
 //     $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;            //Enable implicit TLS encryption
 //     $mail->Port       = 465;                                    //TCP port to connect to; use 587 if you have set `SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS`
 
 //     // Recipients
 //     $mail->setFrom($email);
-//     $mail->addAddress('mohammadarsalanwarsi@gmail.com'); // Recipient email
+//     $mail->addAddress('readershub@gmail.com'); // Recipient email
 
 //     // Content
 //     $mail->isHTML(true);
-//     $mail->Subject = 'E-SHELF Contact-Us';
+//     $mail->Subject = 'READERS-HUB Contact-Us';
 //     $mail->Body    = "
 //       <html>
 //       <head>
