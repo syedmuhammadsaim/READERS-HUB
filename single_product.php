@@ -358,7 +358,7 @@ include 'body_end.php';
             })
         })
 
-        $('.wishlist').on('click', function(e) {
+        $('.product-addto-links .wishlist').on('click', function(e) {
             e.preventDefault();
             var pid = <?= $_GET['pid'] ?>;
             var user = "<?php if (isset($_SESSION['user'])) {
