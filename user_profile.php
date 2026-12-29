@@ -46,7 +46,11 @@ if (isset($_POST['update_profile'])) {
     $ok1 = mysqli_query(connection(), "UPDATE users SET name='$name', email='$email_new' WHERE id='$update_id'");
     $ok2 = mysqli_query(connection(), "UPDATE user_details SET phone='$phone', country='$country', address='$address' WHERE user_id='$update_id'");
     if ($ok1 && $ok2) {
+        // Keep order/cart/wishlist linked if the email changed
         if ($email_new !== $email) {
+            mysqli_query(connection(), "UPDATE orders SET user_id='$email_new', email='$email_new' WHERE user_id='$email'");
+            mysqli_query(connection(), "UPDATE cart SET user_id='$email_new' WHERE user_id='$email'");
+            mysqli_query(connection(), "UPDATE wishlist SET user_id='$email_new' WHERE user_id='$email'");
             $_SESSION['user'] = $email_new;
         }
         echo "<script>alert('Profile updated successfully!'); location.assign('user_profile.php');</script>";
