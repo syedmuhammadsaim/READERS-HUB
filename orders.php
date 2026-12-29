@@ -77,7 +77,7 @@ include 'body_start.php';
         </div>
         <?php
     } else {
-        echo "<h3 class='text-center text-danger'>No Orders Found</h3>";
+        echo "<h3 class='text-center' style='color:#b5653a'>No Orders Found</h3>";
     }
     ?>
 </div>

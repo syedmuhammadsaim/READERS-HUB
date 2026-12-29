@@ -120,7 +120,7 @@ include 'body_start.php';
         </div>
     <?php
     } else {
-        echo "<h3 class='text-center text-danger'>Please Login to Veiw Cart</h3>";
+        echo "<h3 class='text-center' style='color:#b5653a'>Please Login to View Cart</h3>";
     }
     ?>
 </div>

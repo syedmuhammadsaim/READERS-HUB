@@ -3427,7 +3427,7 @@ nav.menu ul li a {
 }
 
 .product .product__thumb .hot__box {
-    background: #cb7a59 none repeat scroll 0 0;
+    background: #b5653a none repeat scroll 0 0;
     color: #fff;
     display: inline-block;
     font-size: 10px;
@@ -3474,7 +3474,7 @@ nav.menu ul li a {
     -moz-border-left-colors: none;
     -moz-border-right-colors: none;
     -moz-border-top-colors: none;
-    border-color: transparent transparent transparent #cb7a59;
+    border-color: transparent transparent transparent #b5653a;
     border-image: none;
     border-style: solid;
     border-width: 6px;
@@ -6815,7 +6815,7 @@ h3.widget-title-modal {
 }
 
 .gallery__menu button:hover, .gallery__menu button.is-checked {
-    background: #71a9d0 none repeat scroll 0 0;
+    background: #b5653a none repeat scroll 0 0;
     color: #fff;
 }
 
@@ -6845,7 +6845,7 @@ h3.widget-title-modal {
 }
 
 .portfolio .thumb .search a i {
-    background-color: #4fc1f0;
+    background-color: #d9a05b;
     border-color: #ffffff;
     border-radius: 100%;
     border-style: solid;
@@ -6863,7 +6863,7 @@ h3.widget-title-modal {
 }
 
 .portfolio .thumb .search a:hover i {
-    background-color: #71a9d0;
+    background-color: #b5653a;
     border-color: #ffffff;
     color: #ffffff;
 }
@@ -6877,7 +6877,7 @@ h3.widget-title-modal {
 }
 
 .portfolio .thumb .link a i {
-    background-color: #71a9d0;
+    background-color: #b5653a;
     border-color: #ffffff;
     border-radius: 100%;
     border-style: solid;
@@ -6898,8 +6898,8 @@ h3.widget-title-modal {
 }
 
 .portfolio .thumb .link a:hover i {
-    background-color: #4fc1f0;
-    border-color: #4fc1f0;
+    background-color: #d9a05b;
+    border-color: #d9a05b;
     border-style: solid;
     border-width: 3px;
     color: #ffffff;
@@ -6933,7 +6933,7 @@ h3.widget-title-modal {
 }
 
 .portfolio .content p {
-    color: #71a9d0;
+    color: #b5653a;
     display: block;
     font-size: 12px;
     font-weight: 400;
@@ -8002,7 +8002,7 @@ p.form-messege.success{
 }
 
 .customer_details .customar__field .input_box label span {
-    color: red;
+    color: #b5653a;
     font-weight: 700;
 }
 
@@ -8041,19 +8041,19 @@ p.form-messege.success{
 }
 
 .create__account .account__field label {
-    color: #a00;
+    color: #b5653a;
     margin: 0 0 5px;
     display: block;
     font-size: 12px;
 }
 
 .create__account .account__field label span {
-    color: red;
+    color: #b5653a;
     font-weight: 700;
 }
 
 .create__account .account__field input {
-    border: 1px solid #a00;
+    border: 1px solid #b5653a;
     height: 40px;
     width: 100%;
     padding: 0 10px;

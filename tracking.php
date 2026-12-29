@@ -22,17 +22,17 @@ include 'body_start.php';
                         $estimatedDelivery = "3-5 days";
                         if ($orderStatus == 'delivered') {
                             $progress = 100;
-                            $pack = "#FFCC00";
-                            $ship = "#FFCC00";
-                            $deliver = "#FFCC00";
+                            $pack = "#d9a05b";
+                            $ship = "#d9a05b";
+                            $deliver = "#d9a05b";
                         } else if ($orderStatus == 'shipped') {
                             $progress = 75;
-                            $pack = "#FFCC00";
-                            $ship = "#FFCC00";
+                            $pack = "#d9a05b";
+                            $ship = "#d9a05b";
                             $deliver = "#888";
                         } else if ($orderStatus == 'packed') {
                             $progress = 50;
-                            $pack = "#FFCC00";
+                            $pack = "#d9a05b";
                             $ship = "#888";
                             $deliver = "#888";
                         } else if ($orderStatus == 'confirmed') {
@@ -57,10 +57,10 @@ include 'body_start.php';
                         $html = "    
                                     <style>
     .order-container {
-        background-color: #1E1E1E;
+        background-color: #faf6f0;
         padding: 30px;
         border-radius: 15px;
-        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+        box-shadow: 0 8px 20px rgba(43, 28, 21, 0.12);
         max-width: 500px;
         width: 100%;
     }
@@ -70,7 +70,7 @@ include 'body_start.php';
         justify-content: space-between;
         align-items: center;
         margin-bottom: 20px;
-        border-bottom: 2px solid #333;
+        border-bottom: 2px solid #f0e4d6;
         padding-bottom: 10px;
     }
 
@@ -81,11 +81,11 @@ include 'body_start.php';
     }
 
     .order-status {
-        background-color: #FFCC00;
+        background-color: #d9a05b;
         padding: 5px 10px;
         border-radius: 20px;
         font-weight: bold;
-        color: #000;
+        color: #fff;
     }
 
     .order-info {
@@ -101,7 +101,7 @@ include 'body_start.php';
     }
 
     .progress-bar {
-        background-color: #333;
+        background-color: #f0e4d6;
         border-radius: 10px;
         overflow: hidden;
         margin: 20px 0;
@@ -109,7 +109,7 @@ include 'body_start.php';
     }
 
     .progress-bar div {
-        background-color: #FFCC00;
+        background-color: #d9a05b;
         height: 20px;
         width: $progress%;
         border-radius: 10px;
@@ -136,7 +136,7 @@ include 'body_start.php';
 
     .step span {
         display: inline-block;
-        background-color: #FFCC00;
+        background-color: #d9a05b;
         width: 20px;
         height: 20px;
         border-radius: 50%;
@@ -255,7 +255,7 @@ include 'body_start.php';
         </div>";
                         } else {
                             $html .= "<div class='step'>
-            <span style='background-color: red;'></span>
+            <span style='background-color: #b5653a;'></span>
             <p>Order Pending Check Email</p>
         </div>";
                         }
