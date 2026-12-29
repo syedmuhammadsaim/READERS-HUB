@@ -10,7 +10,7 @@ $des = mysqli_fetch_assoc(mysqli_query(connection(), "select * from books where 
 <div class="maincontent bg--white pt--80 pb--55">
     <div class="container">
         <div class="row">
-            <div class="col-lg-9 col-12">
+            <div class="col-lg-12 col-12">
                 <div class="wn__single__product">
                     <div class="row">
                         <div class="col-lg-6 col-12">
@@ -71,31 +71,6 @@ $des = mysqli_fetch_assoc(mysqli_query(connection(), "select * from books where 
 
                                         <a href="#"><?= $des['book_category'] ?></a>
                                     </span>
-                                </div>
-                                <div class="product-share">
-                                    <ul>
-                                        <li class="categories-title">Share :</li>
-                                        <li>
-                                            <a href="#">
-                                                <i class="icon-social-twitter icons"></i>
-                                            </a>
-                                        </li>
-                                        <li>
-                                            <a href="#">
-                                                <i class="icon-social-tumblr icons"></i>
-                                            </a>
-                                        </li>
-                                        <li>
-                                            <a href="#">
-                                                <i class="icon-social-facebook icons"></i>
-                                            </a>
-                                        </li>
-                                        <li>
-                                            <a href="#">
-                                                <i class="icon-social-linkedin icons"></i>
-                                            </a>
-                                        </li>
-                                    </ul>
                                 </div>
                             </div>
                         </div>
@@ -222,46 +197,6 @@ $des = mysqli_fetch_assoc(mysqli_query(connection(), "select * from books where 
                     </div>
                 </div>
 
-            </div>
-            <div class="col-lg-3 col-12 md-mt-40 sm-mt-40 mt-5">
-                <div class="shop__sidebar">
-                    <aside class="widget__categories products--cat">
-                        <h3 class="widget__title">Product Categories</h3>
-                        <ul>
-                            <?php
-                            $cat_list = mysqli_query(connection(), "select * from categories");
-                            foreach ($cat_list as $c) {
-                                $count = mysqli_fetch_assoc(mysqli_query(connection(), "SELECT COUNT(*) AS fantasy_book_count FROM books WHERE book_category = '" . $c['category_name'] . "';"));
-                            ?>
-                                <li><a href="#"><?= $c['category_name'] ?> <span>(<?= $count['fantasy_book_count'] ?>)</span></a></li>
-                            <?php
-                            }
-                            ?>
-                        </ul>
-                    </aside>
-                    <!-- <aside class="widget__categories pro--range">
-                        <h3 class="widget__title">Filter by price</h3>
-                        <div class="content-shopby">
-                            <div class="price_filter s-filter clear">
-                                <form action="code.php" method="GET">
-                                    <div id="slider-range"></div>
-                                    <div class="slider__range--output">
-                                        <div class="price__output--wrap">
-                                            <div class="price--output mb-3">
-                                                <span>Price:</span>
-                                                    <input type="text" id="p_filter" readonly="" name="pric_filter">
-                                            </div>
-                                            <div class="price--filter">
-                                                <button class="btn btn-dark" href="#">Filter</button>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </form>
-                            </div>
-                        </div>
-                    </aside> -->
-
-                </div>
             </div>
             <div class="col-12">
                 <div class="wn__related__product pt--80 pb--50">
