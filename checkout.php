@@ -146,7 +146,7 @@ include 'body_start.php';
                             data-bs-parent="#accordion">
                             <div class="payment-body fw-bold">
                                 Account Name: E-Shelf <br>
-                                Jazzcash: +92345678900 <br> EasyPaisa: +92345678900</div>
+                                Jazzcash: +92 (300) 123-4567 <br> EasyPaisa: +92 (300) 123-4567</div>
                         </div>
                     </div>
 

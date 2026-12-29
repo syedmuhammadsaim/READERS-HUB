@@ -16,7 +16,7 @@ include 'body_start.php';
                         <span>Confirm pending orders from your email within 1 hour or your order will be cancelled</span>
                     </div>
                     <div class="checkout_info">
-                        <span>Payment should be made in advance and receipt should be provided on Whatsapp +92 9999999999 for order confirmation within 24 hours</span>
+                        <span>Payment should be made in advance and receipt should be provided on Whatsapp +92 (300) 123-4567 for order confirmation within 24 hours</span>
                     </div>
 
                 </div>
