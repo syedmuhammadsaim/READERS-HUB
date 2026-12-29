@@ -47,11 +47,10 @@ CREATE TABLE `books` (
 --
 
 /*M!999999\- enable the sandbox mode */ 
-INSERT INTO `books` (id,book_name,book_des,book_price,book_author,book_category,book_pdf,book_img1,book_img2,after_discount_price,pdf_price,status) VALUES
-(1,'Steve Jobs','The exclusive biography of Apple co-founder Steve Jobs, based on forty interviews with Jobs and hundreds of others.',2500,'Walter Isaacson','Biography','no','book-front-steve-jobs.jpg','book-back-steve-jobs.jpg',1999,0,'In Stock'),
+INSERT INTO `books` (`id`, `book_name`, `book_des`, `book_price`, `book_author`, `book_category`, `book_pdf`, `book_img1`, `book_img2`, `after_discount_price`, `pdf_price`, `status`) VALUES (1,'Steve Jobs','The exclusive biography of Apple co-founder Steve Jobs, based on forty interviews with Jobs and hundreds of others.',2500,'Walter Isaacson','Biography','no','book-front-steve-jobs.jpg','book-back-steve-jobs.jpg',1999,0,'In Stock'),
 (2,'Becoming','The memoir of former First Lady Michelle Obama, from her childhood in Chicago to her years in the White House.',2200,'Michelle Obama','Biography','no','book-front-becoming.jpg','book-back-becoming.jpg',1750,0,'In Stock'),
 (3,'Long Walk to Freedom','Nelson Mandela autobiography: his childhood, his fight against apartheid, and twenty-seven years in prison.',2000,'Nelson Mandela','Biography','no','book-front-long-walk-to-freedom.jpg','book-back-long-walk-to-freedom.jpg',1599,0,'In Stock'),
-(4,'Charlotte''s Web','A spider named Charlotte saves a pig named Wilbur with her web. A timeless story of friendship.',1200,'E. B. White','Children Books','no','book-front-charlottes-web.jpg','book-back-charlottes-web.jpg',950,0,'In Stock'),
+(4,'Charlotte\'s Web','A spider named Charlotte saves a pig named Wilbur with her web. A timeless story of friendship.',1200,'E. B. White','Children Books','no','book-front-charlottes-web.jpg','book-back-charlottes-web.jpg',950,0,'In Stock'),
 (5,'The Very Hungry Caterpillar','A caterpillar eats through many foods and becomes a butterfly. A classic for young readers.',900,'Eric Carle','Children Books','no','book-front-the-very-hungry-caterpillar.jpg','book-back-the-very-hungry-caterpillar.jpg',700,0,'In Stock'),
 (6,'Matilda','A gifted girl with terrible parents and a cruel headmistress discovers she has special powers.',1300,'Roald Dahl','Children Books','no','book-front-matilda.jpg','book-back-matilda.jpg',1050,0,'In Stock'),
 (7,'To Kill a Mockingbird','A lawyer defends a Black man accused of a crime in the American South. A story of justice and courage.',1500,'Harper Lee','Classics','no','book-front-to-kill-a-mockingbird.jpg','book-back-to-kill-a-mockingbird.jpg',1199,0,'In Stock'),
@@ -64,7 +63,7 @@ INSERT INTO `books` (id,book_name,book_des,book_price,book_author,book_category,
 (14,'Leaves of Grass','Whitman great collection of free verse celebrating the self, nature, and America.',1100,'Walt Whitman','Poetry','no','book-front-leaves-of-grass.jpg','book-back-leaves-of-grass.jpg',899,0,'In Stock'),
 (15,'Milk and Honey','Poems about survival, love, loss, and femininity, divided into four chapters.',1200,'Rupi Kaur','Poetry','no','book-front-milk-and-honey.jpg','book-back-milk-and-honey.jpg',950,0,'In Stock'),
 (16,'Thinking, Fast and Slow','How two systems of thought, fast and slow, shape our judgments and decisions.',2000,'Daniel Kahneman','Psychology','no','book-front-thinking-fast-and-slow.jpg','book-back-thinking-fast-and-slow.jpg',1599,0,'In Stock'),
-(17,'Man''s Search for Meaning','A psychiatrist memoir of surviving the Holocaust and his theory of finding meaning in suffering.',1300,'Viktor E. Frankl','Psychology','no','book-front-mans-search-for-meaning.jpg','book-back-mans-search-for-meaning.jpg',1050,0,'In Stock'),
+(17,'Man\'s Search for Meaning','A psychiatrist memoir of surviving the Holocaust and his theory of finding meaning in suffering.',1300,'Viktor E. Frankl','Psychology','no','book-front-mans-search-for-meaning.jpg','book-back-mans-search-for-meaning.jpg',1050,0,'In Stock'),
 (18,'The Power of Habit','How habits work and how they can be changed in life, business, and society.',1600,'Charles Duhigg','Psychology','no','book-front-the-power-of-habit.jpg','book-back-the-power-of-habit.jpg',1299,0,'In Stock'),
 (19,'The Innovators','The story of the people who created the computer and the internet.',2100,'Walter Isaacson','Technology','no','book-front-the-innovators.jpg','book-back-the-innovators.jpg',1699,0,'In Stock'),
 (20,'Clean Code','A handbook of agile software craftsmanship with practical rules for writing clean code.',2300,'Robert C. Martin','Technology','no','book-front-clean-code.jpg','book-back-clean-code.jpg',1899,0,'In Stock'),
@@ -74,7 +73,16 @@ INSERT INTO `books` (id,book_name,book_des,book_price,book_author,book_category,
 (24,'Vagabonding','An uncommon guide to the art of long-term world travel.',1300,'Rolf Potts','Travel','no','book-front-vagabonding.jpg','book-back-vagabonding.jpg',1050,0,'In Stock'),
 (25,'Rich Dad Poor Dad','Lessons about money and investing learned from two fathers with different views on wealth.',1500,'Robert T. Kiyosaki','Business and Economics','no','book-front-rich-dad-poor-dad.jpg','book-back-rich-dad-poor-dad.jpg',1199,0,'In Stock'),
 (26,'The Lean Startup','How to build a successful startup using continuous innovation and validated learning.',1800,'Eric Ries','Business and Economics','no','book-front-the-lean-startup.jpg','book-back-the-lean-startup.jpg',1450,0,'In Stock'),
-(27,'Thinking in Bets','How to make smarter decisions when you do not have all the facts.',1600,'Annie Duke','Business and Economics','no','book-front-thinking-in-bets.jpg','book-back-thinking-in-bets.jpg',1299,0,'In Stock');
+(27,'Thinking in Bets','How to make smarter decisions when you do not have all the facts.',1600,'Annie Duke','Business and Economics','no','book-front-thinking-in-bets.jpg','book-back-thinking-in-bets.jpg',1299,0,'In Stock'),
+(28,'The Story of Art','A classic introduction to the history of art, from cave paintings to modern times.',2000,'E. H. Gombrich','Art and Design','no','book-front-the-story-of-art.jpg','book-back-the-story-of-art.jpg',1599,0,'In Stock'),
+(29,'Steal Like an Artist','Ten things nobody told you about being creative. A short, punchy guide for makers.',1200,'Austin Kleon','Art and Design','no','book-front-steal-like-an-artist.jpg','book-back-steal-like-an-artist.jpg',950,0,'In Stock'),
+(30,'Ways of Seeing','John Berger examines how we look at art and how images shape our understanding.',1300,'John Berger','Art and Design','no','book-front-ways-of-seeing.jpg','book-back-ways-of-seeing.jpg',1050,0,'In Stock'),
+(31,'Salt Fat Acid Heat','Master the four elements of good cooking and learn to cook by instinct, not just recipes.',1800,'Samin Nosrat','Cooking and Food','no','book-front-salt-fat-acid-heat.jpg','book-back-salt-fat-acid-heat.jpg',1450,0,'In Stock'),
+(32,'The Food Lab','Better home cooking through science. Recipes tested and explained for perfect results.',2200,'J. Kenji Lopez-Alt','Cooking and Food','no','book-front-the-food-lab.jpg','book-back-the-food-lab.jpg',1799,0,'In Stock'),
+(33,'Kitchen Confidential','Anthony Bourdain memoir of life behind the kitchen doors of New York restaurants.',1500,'Anthony Bourdain','Cooking and Food','no','book-front-kitchen-confidential.jpg','book-back-kitchen-confidential.jpg',1199,0,'In Stock'),
+(34,'Open','The candid autobiography of tennis legend Andre Agassi, from prodigy to champion.',1600,'Andre Agassi','Sports','no','book-front-open-andre-agassi.jpg','book-back-open-andre-agassi.jpg',1299,0,'In Stock'),
+(35,'Shoe Dog','Nike founder Phil Knight tells the story of building the world most famous shoe brand.',1700,'Phil Knight','Sports','no','book-front-shoe-dog.jpg','book-back-shoe-dog.jpg',1399,0,'In Stock'),
+(36,'Moneyball','How a small baseball team used statistics to compete with the richest clubs in the league.',1500,'Michael Lewis','Sports','no','book-front-moneyball.jpg','book-back-moneyball.jpg',1199,0,'In Stock');
 
 -- --------------------------------------------------------
 
@@ -105,8 +113,7 @@ CREATE TABLE `categories` (
 -- Dumping data for table `categories`
 --
 
-INSERT INTO `categories` (id, category_name) VALUES
-(1,'Biography'),
+INSERT INTO `categories` (`id`, `category_name`) VALUES (1,'Biography'),
 (2,'Children Books'),
 (3,'Classics'),
 (4,'Crime and Detective'),
@@ -114,7 +121,10 @@ INSERT INTO `categories` (id, category_name) VALUES
 (6,'Psychology'),
 (7,'Technology'),
 (8,'Travel'),
-(9,'Business and Economics');
+(9,'Business and Economics'),
+(10,'Art and Design'),
+(11,'Cooking and Food'),
+(12,'Sports');
 
 -- --------------------------------------------------------
 
