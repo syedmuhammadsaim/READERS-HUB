@@ -47,16 +47,7 @@ $url = $client->createAuthUrl();
 										<p>Don't have an account yet? <a href="user_signup.php">Sign up here</a>
 										</p>
 									</div>
-									<div class="d-grid">
-										<a class="btn my-4 shadow-sm btn-light" href="<?= $url; ?>"> <span class="d-flex justify-content-center align-items-center">
-												<img class="me-2" src="assets/images/icons/search.svg" width="16" alt="Image Description">
-												<span>Sign in with Google</span>
-											</span>
-										</a>
-									</div>
-									<div class="login-separater text-center mb-4"> <span>OR SIGN IN WITH EMAIL</span>
-										<hr />
-									</div>
+
 									<div class="errors_ajax"></div>
 									<div class="form-body">
 										<form class="row g-3">
@@ -84,6 +75,16 @@ $url = $client->createAuthUrl();
 												</div>
 											</div>
 										</form>
+									</div>
+									<div class="login-separater text-center mb-4 mt-4"> <span>OR SIGN IN WITH GOOGLE</span>
+										<hr />
+									</div>
+									<div class="d-grid">
+										<a class="btn mb-0 shadow-sm btn-light" href="<?= $url; ?>"> <span class="d-flex justify-content-center align-items-center">
+												<img class="me-2" src="assets/images/icons/search.svg" width="16" alt="Image Description">
+												<span>Sign in with Google</span>
+											</span>
+										</a>
 									</div>
 								</div>
 							</div>
