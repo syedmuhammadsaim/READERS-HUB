@@ -224,6 +224,10 @@ body {
 }
 
 /* Keep space above footer so content is not overlapped */
+.cart-main-area {
+    padding-bottom: 100px !important;
+}
+
 .maincontent.pb--55 {
     padding-bottom: 55px !important;
 }
