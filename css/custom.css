@@ -231,6 +231,32 @@ body {
     padding-bottom: 0;
 }
 
+/* Home slider banner: slightly bigger banner */
+.slider-area .slide.fullscreen {
+    min-height: 94vh;
+    padding: 40px 0;
+}
+
+.slider-area .slide .slider__content h2 {
+    font-size: 78px;
+}
+
+.slider-area .slide .slider__content a.shopbtn {
+    font-size: 15px;
+    line-height: 42px;
+}
+
+@media only screen and (max-width: 991px) {
+    .slider-area .slide.fullscreen {
+        min-height: 75vh !important;
+        padding: 120px 0 !important;
+    }
+
+    .slider-area .slide .slider__content h2 {
+        font-size: 54px;
+    }
+}
+
 /* Home slider banner: new background image + readable text */
 .slider-area .slide.bg-image--1,
 .slider-area .slide.bg-image--7 {
