@@ -1,3 +1,4 @@
 .freebuff/
 vendor/
 *.log
+google_config.php

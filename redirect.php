@@ -2,10 +2,14 @@
 session_start();
 include 'config.php';
 require __DIR__ . '/vendor/autoload.php';
+$googleConfig = __DIR__ . '/google_config.php';
+if (is_file($googleConfig)) {
+    require $googleConfig;
+}
 $client = new Google\Client;
-$client->setClientId("626289507202-0nrt0q9ak03houmipe16e6l9cmhl4h8i.apps.googleusercontent.com");
-$client->setClientSecret("YOUR_GOOGLE_CLIENT_SECRET");
-$client->setRedirectUri("http://localhost/READERS-HUB/redirect.php");
+$client->setClientId(defined('GOOGLE_CLIENT_ID') ? GOOGLE_CLIENT_ID : 'YOUR_GOOGLE_CLIENT_ID');
+$client->setClientSecret(defined('GOOGLE_CLIENT_SECRET') ? GOOGLE_CLIENT_SECRET : 'YOUR_GOOGLE_CLIENT_SECRET');
+$client->setRedirectUri('http://localhost/' . basename(__DIR__) . '/redirect.php');
 if(isset($_GET['code'])){
     $token = $client->fetchAccessTokenWithAuthCode($_GET['code']);
     $client->setAccessToken($token['access_token']);
