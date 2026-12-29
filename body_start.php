@@ -20,7 +20,7 @@
                                 </li>
                                 <li class=""><a href="shop.php">Shop</a>
                                 </li>
-                                <li class="drop"><a type="button">Books</a>
+                                <li class="drop"><a href="shop.php" type="button">Books</a>
                                     <div class="megamenu mega03">
                                         <ul class="item item03">
                                             <li class="title"></li>
@@ -110,7 +110,7 @@
                                 </li>
                                 <li><a href="shop.php">Shop</a>
                                 </li>
-                                <li><a href="">Books</a>
+                                <li><a href="shop.php">Books</a>
                                     <ul>
                                         <?php
                                          $cate = mysqli_query(connection(), "select * from categories");

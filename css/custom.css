@@ -400,3 +400,33 @@ button[type="submit"]:hover {
     letter-spacing: 4px;
     text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
 }
+
+/* Books dropdown menu: dark links on warm light panel */
+.mainmenu__nav .meninmenu li.drop .megamenu,
+.oth-page .mainmenu__nav .meninmenu li.drop .megamenu,
+.is-sticky .mainmenu__nav .meninmenu li.drop .megamenu {
+    background: #fffaf4 !important;
+    border-top: 2px solid #d9a05b;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 12px 30px rgba(43, 28, 21, 0.25);
+}
+
+.mainmenu__nav .meninmenu li.drop .megamenu .item > li.title:empty {
+    display: none;
+}
+
+.mainmenu__nav .meninmenu li.drop .megamenu .item li a,
+.oth-page .mainmenu__nav .meninmenu li.drop .megamenu .item li a,
+.is-sticky .mainmenu__nav .meninmenu li.drop .megamenu .item li a {
+    color: #2b1c15 !important;
+    font-size: 13px;
+    line-height: 32px;
+    padding-left: 0;
+}
+
+.mainmenu__nav .meninmenu li.drop .megamenu .item li a:hover,
+.oth-page .mainmenu__nav .meninmenu li.drop .megamenu .item li a:hover,
+.is-sticky .mainmenu__nav .meninmenu li.drop .megamenu .item li a:hover {
+    color: #b5653a !important;
+    padding-left: 5px;
+}
