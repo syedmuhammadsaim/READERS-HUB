@@ -879,6 +879,17 @@ if (isset($_POST['cartcount'])) {
   }
 }
 
+// WISHLIST COUNT
+if (isset($_POST['wishlistcount'])) {
+  if (isset($_SESSION['user'])) {
+    $sql = mysqli_query(connection(), "SELECT count(*) as total FROM wishlist WHERE user_id='$_SESSION[user]'");
+    $data = mysqli_fetch_assoc($sql);
+    echo $data['total'];
+  } else {
+    echo "0";
+  }
+}
+
 // update cart quantity
 if (isset($_POST['update_quantity_data'])) {
   $pid = $_POST['update_qty_id'];

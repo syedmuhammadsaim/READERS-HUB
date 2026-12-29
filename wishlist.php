@@ -9,6 +9,7 @@ include 'body_start.php';
     if (isset($_SESSION['user'])) {
     ?>
         <div class="container">
+            <h3 class="mb-4" style="color:#b5653a; font-weight:600;">My Wishlist</h3>
             <div class="row">
                 <div class="col-md-12 col-sm-12 ol-lg-12">
                     <div class="table-content wnro__table table-responsive">
@@ -24,6 +25,9 @@ include 'body_start.php';
                             <tbody>
                                 <?php
                                 $wishdata = mysqli_query(connection(), "select wishlist.*, books.book_img1,books.book_name,books.after_discount_price from wishlist inner join books on wishlist.book_id=books.id where user_id='" . $_SESSION['user'] . "'");
+                                if (mysqli_num_rows($wishdata) == 0) {
+                                    echo "<tr><td colspan='4' class='text-center' style='padding:30px; color:#b5653a;'>Your wishlist is empty. <a href='shop.php'>Browse books</a></td></tr>";
+                                }
                                 foreach ($wishdata as $data) {
                                 ?>
                                     <tr>
@@ -57,6 +61,7 @@ include 'body_start.php';
 include 'body_end.php';
 include 'footer.php';
 ?>
+<script src="js/vendor/jquery.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 <script>
     $(".deletewishbtn").on('click', function() {

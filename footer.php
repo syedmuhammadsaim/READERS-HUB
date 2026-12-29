@@ -16,9 +16,23 @@
             }
         })
     }
+    function wishlistcount() {
+        $.ajax({
+            url: 'code.php',
+            method: 'post',
+            data: {
+                wishlistcount: 1
+            },
+            success: function(response) {
+                $("#wishlist_count").html(response);
+            }
+        })
+    }
     cartcount();
+    wishlistcount();
     setInterval(function() {
         cartcount();
+        wishlistcount();
     }, 1000);
 </script>
 </body>
