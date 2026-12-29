@@ -7,7 +7,7 @@
                 <div class="row">
                     <div class="col-md-6 col-sm-6 col-6 col-lg-2">
                         <div class="logo d-flex align-items-center gap-2">
-                            <a href="index-2.html">
+                            <a href="index.php">
                                 <img src="Images/main_images/<?php echo $main['logo'] ?>" alt="logo images" style="width: 72px; height: auto;">
                             </a>
                             <!-- <p style="font-size: 20px;color: #ce7852;font-weight: bold"><?php echo $main['name'] ?></p> -->

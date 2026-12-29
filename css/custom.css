@@ -25,3 +25,33 @@
 .row {
     --bs-gutter-x: 30px;
   }
+
+/* Header logo alignment */
+.header__area .logo {
+    display: flex;
+    align-items: center;
+    height: 90px;
+    line-height: normal;
+}
+
+.header__area .logo img {
+    width: 72px;
+    height: auto;
+    max-height: 72px;
+    display: block;
+}
+
+/* Sticky header: keep logo inside the bar, not cut at the top */
+.header__area.sticky__header.is-sticky .logo {
+    height: 55px;
+    width: auto;
+    line-height: normal;
+    display: flex;
+    align-items: center;
+}
+
+.header__area.sticky__header.is-sticky .logo img {
+    width: 52px;
+    height: auto;
+    max-height: 46px;
+}
