@@ -55,3 +55,116 @@
     height: auto;
     max-height: 46px;
 }
+
+/* My Account dropdown card */
+.header__area .searchbar__content.setting__block {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    max-height: none;
+    overflow: visible;
+    padding-top: 14px;
+    min-width: 220px;
+}
+
+.header__area .searchbar__content.setting__block .content-inner {
+    max-width: 220px;
+    min-width: 220px;
+    padding: 18px 20px 16px;
+    border-radius: 12px;
+    background: #fff;
+    border: 1px solid #f0e6dc;
+    box-shadow: 0 12px 30px rgba(43, 29, 22, 0.14);
+    overflow: visible;
+}
+
+.header__area .searchbar__content.setting__block .content-inner::before {
+    content: "";
+    position: absolute;
+    top: -7px;
+    right: 34px;
+    width: 12px;
+    height: 12px;
+    background: #fff;
+    border-left: 1px solid #f0e6dc;
+    border-top: 1px solid #f0e6dc;
+    transform: rotate(45deg);
+}
+
+.header__area .searchbar__content .content-inner .switcher-currency {
+    margin: 0;
+}
+
+.header__area .searchbar__content .content-inner .switcher-currency .label {
+    border-bottom: 1px solid #f3ebe2;
+    margin: 0 0 8px;
+    padding-bottom: 10px;
+    line-height: normal;
+}
+
+.header__area .searchbar__content .content-inner .switcher-currency .label span {
+    color: #2b1d16;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    line-height: normal;
+}
+
+.header__area .searchbar__content .content-inner .setting__menu {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-top: 6px;
+}
+
+.header__area .searchbar__content .content-inner .setting__menu span a {
+    color: #4a3a30;
+    font-size: 13.5px;
+    font-weight: 500;
+    line-height: 1.3;
+    padding: 9px 10px;
+    border-radius: 8px;
+    text-transform: none;
+    transition: all 0.2s ease;
+}
+
+.header__area .searchbar__content .content-inner .setting__menu span a:hover {
+    background: #f8f0e7;
+    color: #b5653a;
+    padding-left: 14px;
+}
+
+/* Search popup: compact search bar */
+.minisearch .field__search {
+    max-width: 520px;
+    padding: 0 15px;
+}
+
+.minisearch .field__search input {
+    background: #fff;
+    color: #2b1d16;
+    border: 0;
+    border-radius: 40px;
+    height: 54px;
+    padding: 10px 60px 10px 24px;
+    font-size: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.minisearch .field__search input::placeholder {
+    color: #9b8b7e;
+}
+
+.minisearch .field__search .action {
+    right: 22px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.minisearch .field__search .action a i {
+    color: #2b1d16;
+    font-size: 22px;
+    height: 44px;
+    width: 44px;
+    line-height: 44px;
+}
