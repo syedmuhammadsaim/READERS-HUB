@@ -85,6 +85,12 @@ $query = "SELECT users.id AS user_id, users.name, users.email, users.role,
 $result = mysqli_query(connection(), $query);
 $data = mysqli_fetch_assoc($result);
 
+if (!$data) {
+    unset($_SESSION['user']);
+    echo "<script>location.assign('user_signin.php');</script>";
+    exit;
+}
+
 $profileImg = !empty($data['profile_image']) ? 'Images/profile_images/' . $data['profile_image'] : 'Images/main_images/user_icon.png';
 ?>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" rel="stylesheet">
