@@ -50,7 +50,7 @@ include('body_start.php');
             &.has-file {
                 .icon:before {
                     content: "\f00c";
-                    color: #5AAC7B;
+                    color: #b5653a;
                 }
             }
         }

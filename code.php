@@ -112,7 +112,7 @@ if (isset($_POST['forgot_email'])) {
     .header {
       text-align: center;
       padding: 30px 0;
-      background-color: #ce7852; /* Premium green color */
+      background-color: #b5653a; /* Premium green color */
       color: #fff;
     }
     .header-text {
@@ -126,7 +126,7 @@ if (isset($_POST['forgot_email'])) {
     .otp-code {
       font-size: 36px;
       font-weight: bold;
-      color: #ce7852; /* Premium green color */
+      color: #b5653a; /* Premium green color */
       background-color: #f0f0f0;
       padding: 10px 20px;
       border-radius: 5px;
@@ -957,7 +957,7 @@ if (isset($_POST['order_name'])) {
             .header {
                 text-align: center;
                 padding: 20px;
-                background-color: #ce7852;  /* Premium Green */
+                background-color: #b5653a;  /* Premium Green */
                 color: #ffffff;
                 border-radius: 10px 10px 0 0;
             }
@@ -974,7 +974,7 @@ if (isset($_POST['order_name'])) {
                 margin: 10px 0;
             }
             .content b {
-                color: #ce7852;  /* Premium Green */
+                color: #b5653a;  /* Premium Green */
             }
             .cta-button {
                 display: block;
@@ -983,15 +983,15 @@ if (isset($_POST['order_name'])) {
                 padding: 10px 20px;
                 font-size: 16px;
                 font-weight: bold;
-                color: #ce7852 !important;  /* Premium Green */
+                color: #b5653a !important;  /* Premium Green */
                 background-color: #ffffff;
-                border: 2px solid #ce7852;  /* Premium Green */
+                border: 2px solid #b5653a;  /* Premium Green */
                 border-radius: 5px;
                 text-decoration: none;
                 text-align: center;
             }
             .cta-button:hover {
-                background-color: #ce7852;  /* Premium Green */
+                background-color: #b5653a;  /* Premium Green */
                 color: #ffffff;
             }
             .footer {
@@ -1004,7 +1004,7 @@ if (isset($_POST['order_name'])) {
                 border-top: 1px solid #ddd;
             }
             .footer a {
-                color: #ce7852;  /* Premium Green */
+                color: #b5653a;  /* Premium Green */
                 text-decoration: none;
             }
             .footer a:hover {
