@@ -1,6 +1,6 @@
 <!-- Footer Area -->
 <footer id="wn__footer" class="footer__area" style="background:linear-gradient(135deg,#241812 0%,#3d281b 55%,#5a3a24 100%); color:#efe4d8; margin-top:80px; padding:0; height:auto; min-height:0; border-top:3px solid #d9a05b;">
-    <div style="max-width:1100px; margin:0 auto; padding:22px 20px 16px; display:flex; flex-wrap:wrap; align-items:flex-start; justify-content:space-between; gap:20px;">
+    <div style="max-width:1100px; margin:0 auto; padding:12px 20px 10px; display:flex; flex-wrap:wrap; align-items:flex-start; justify-content:space-between; gap:12px;">
         <div style="max-width:320px;">
             <a href="index.php" style="display:inline-block;">
                 <img src="Images/main_images/<?php echo $main['logo'] ?>" alt="READERS-HUB" style="width:100px; height:auto; display:block;">
@@ -18,7 +18,7 @@
         </ul>
     </div>
     <div style="border-top:1px solid rgba(255,255,255,0.12);">
-        <div style="max-width:1100px; margin:0 auto; padding:10px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; font-size:12px; color:#b9a99b;">
+        <div style="max-width:1100px; margin:0 auto; padding:8px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; font-size:12px; color:#b9a99b;">
             <span>&copy; 2024 READERS-HUB. All Rights Reserved.</span>
             <span style="display:flex; flex-wrap:wrap; gap:16px;">
                 <a href="mailto:<?php echo $main['email']; ?>" style="color:#b9a99b; text-decoration:none;"><?php echo $main['email']; ?></a>

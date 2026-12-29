@@ -30,7 +30,7 @@ $main = mysqli_fetch_assoc(mysqli_query(connection(), "SELECT * FROM website WHE
     <link rel="stylesheet" href="css/style.css">
 
     <!-- Cusom css -->
-    <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="css/custom.css?v=2">
 
     <!-- Modernizer js -->
     <script src="js/vendor/modernizr-3.5.0.min.js"></script>

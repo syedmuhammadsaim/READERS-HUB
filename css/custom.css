@@ -216,11 +216,13 @@ body {
 
 #wrapper {
     width: 100%;
-    min-height: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 #wn__footer {
-    margin-top: 16px !important;
+    margin-top: auto !important;
 }
 
 /* Keep space above footer so content is not overlapped */
