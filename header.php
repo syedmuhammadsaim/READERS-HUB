@@ -34,4 +34,7 @@ $main = mysqli_fetch_assoc(mysqli_query(connection(), "SELECT * FROM website WHE
 
     <!-- Modernizer js -->
     <script src="js/vendor/modernizr-3.5.0.min.js"></script>
+    <script>
+        if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+    </script>
 </head>
