@@ -28,17 +28,12 @@
     <div class="copyright__wrapper">
         <div class="container">
             <div class="row">
-                <div class="col-lg-6 col-md-6 col-sm-12">
+                <div class="col-lg-12">
                     <div class="copyright">
-                        <div class="copy__right__inner text-start">
-                            <p>&copy; 2024, All Rights Reserved. by <a
-                                    href="Admin/index.php" target="_blank">Dev Dynasty</a></p>
+                        <div class="copy__right__inner text-center">
+                            <p>&copy; 2024 READERS-HUB. All Rights Reserved. | <a
+                                    href="Admin/index.php" target="_blank">Admin</a></p>
                         </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 col-md-6 col-sm-12">
-                    <div class="payment text-end">
-                        <img src="images/icons/payment.png" alt="" />
                     </div>
                 </div>
             </div>
