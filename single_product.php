@@ -264,14 +264,14 @@ $des = mysqli_fetch_assoc(mysqli_query(connection(), "select * from books where 
             </div>
         </div>
     </div>
-    <!-- End main Content -->
+</div>
+<!-- End main Content -->
 
-    <?php
-    include 'body_end.php';
-    include 'footer.php'
-    ?>
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script>
+<?php
+include 'body_end.php';
+?>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script>
         $(document).ready(function() {
             $('#addtocart').on('click', function() {
                 var pid = <?= $_GET['pid'] ?>;
@@ -357,3 +357,4 @@ $des = mysqli_fetch_assoc(mysqli_query(connection(), "select * from books where 
             })
         })
     </script>
+<?php include 'footer.php'; ?>

@@ -200,11 +200,11 @@ body {
 
 /* Reduce empty space above footer on product page */
 .maincontent.pb--55 {
-    padding-bottom: 20px !important;
+    padding-bottom: 0 !important;
 }
 
 .wn__related__product {
-    padding-bottom: 10px;
+    padding-bottom: 0;
 }
 
 /* Home slider banner: new background image + readable text */
