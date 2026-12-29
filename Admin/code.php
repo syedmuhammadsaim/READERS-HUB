@@ -1,6 +1,7 @@
 <?php
 session_start();
 include '../config.php';
+require __DIR__ . '/../mail_helper.php';
 
 // ...........admin login............
 if (isset($_POST['admin_email'])) {
@@ -95,12 +96,25 @@ if (isset($_POST['book_title'])) {
         if (empty($pdf_price)) {
             echo "missing";
         } else {
-            $sql = "INSERT INTO books (book_name, book_des, book_author, book_price, after_discount_price,book_pdf, pdf_price, book_category, book_img1, book_img2,status) VALUES ('$book_title', '$book_description', '$book_author', '$orignal_price', '$discounted_price', '$pdf', '$pdf_price', '$category', '$front_image', '$back_image','In Stock')";
+            $pdf_file_name = '';
+            if (isset($_FILES['pdf_file']) && $_FILES['pdf_file']['error'] === 0) {
+                $pdf_file_name = basename($_FILES['pdf_file']['name']);
+                $pdf_ext = strtolower(pathinfo($pdf_file_name, PATHINFO_EXTENSION));
+                if ($pdf_ext !== 'pdf') {
+                    echo "extention_error";
+                    return;
+                }
+            }
+            $sql = "INSERT INTO books (book_name, book_des, book_author, book_price, after_discount_price,book_pdf, pdf_price, pdf_file, book_category, book_img1, book_img2,status) VALUES ('$book_title', '$book_description', '$book_author', '$orignal_price', '$discounted_price', '$pdf', '$pdf_price', '$pdf_file_name', '$category', '$front_image', '$back_image','In Stock')";
             $result = mysqli_query(connection(), $sql);
 
             if ($result) {
                 if (move_uploaded_file($_FILES['front_image']['tmp_name'], "../Images/books_images/" . $front_image)) {
                     if (move_uploaded_file($_FILES['back_image']['tmp_name'], "../Images/books_images/" . $back_image)) {
+                        if ($pdf_file_name !== '' && isset($_FILES['pdf_file'])) {
+                            if (!is_dir('../Images/books_pdf')) { mkdir('../Images/books_pdf', 0755, true); }
+                            move_uploaded_file($_FILES['pdf_file']['tmp_name'], '../Images/books_pdf/' . $pdf_file_name);
+                        }
                         echo "success";
                     } else {
                         echo "image_error";
@@ -479,11 +493,23 @@ if (isset($_POST['part_status_id'])) {
 
 // update order status
 if (isset($_POST['order_update_id'])) {
-    $id = $_POST['order_update_id'];
-    $status = $_POST['order_update_value'];
+    $id = (int)$_POST['order_update_id'];
+    $status = mysqli_real_escape_string(connection(), $_POST['order_update_value']);
     $sql = "UPDATE orders SET status = '$status' WHERE id = '$id'";
     $result = mysqli_query(connection(), $sql);
     if ($result) {
+        // send status update email to customer
+        $q = mysqli_query(connection(), "SELECT full_name, email, book_name FROM orders WHERE id = '$id'");
+        $o = mysqli_fetch_assoc($q);
+        if ($o && !empty($o['email'])) {
+            $body = "<html><body style='font-family:Arial,sans-serif;'>
+                <h2 style='color:#b5653a;'>Order Status Update</h2>
+                <p>Dear <b>" . htmlspecialchars($o['full_name']) . "</b>,</p>
+                <p>The status of your order for <b>" . htmlspecialchars($o['book_name']) . "</b> has been updated to: <b>" . htmlspecialchars($status) . "</b>.</p>
+                <p>Thank you for shopping with READERS-HUB.</p>
+            </body></html>";
+            send_mail($o['email'], 'Order Status Update - READERS-HUB', $body);
+        }
         echo "success";
     } else {
         echo "failed";

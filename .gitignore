@@ -2,3 +2,4 @@
 vendor/
 *.log
 google_config.php
+mail_config.php

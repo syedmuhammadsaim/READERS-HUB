@@ -2,19 +2,7 @@
 session_start();
 include 'config.php';
 // mailer code
-//Import PHPMailer classes into the global namespace
-//These must be at the top of your script, not inside a function
-use PHPMailer\PHPMailer\PHPMailer;
-use PHPMailer\PHPMailer\SMTP;
-use PHPMailer\PHPMailer\Exception;
-
-//Load Composer's autoloader
-require 'vendor/autoload.php';
-
-//Create an instance; passing `true` enables exceptions
-$mail = new PHPMailer(true);
-$mail->SMTPDebug = 3;
-$mail->Debugoutput = 'error_log';
+require __DIR__ . '/mail_helper.php';
 // mailer code
 
 // user signup code 
@@ -937,7 +925,7 @@ if (isset($_POST['order_name'])) {
     }
     $book_name = mysqli_real_escape_string(connection(), $c['book_name']);
     $author = mysqli_real_escape_string(connection(), $c['book_author']);
-    $insert = mysqli_query(connection(), "INSERT INTO `orders`(`quantity`, `type`, `user_id`, `full_name`, `country`, `address`, `city`, `zip`, `phone`, `email`, `book_img`, `book_name`, `price`, `author`, `status`) VALUES ('" . $c['quantity'] . "','" . $c['type'] . "','" . $c['user_id'] . "','" . $order_name . "','$order_country','" . $order_address . "','" . $order_city . "','$order_zip','" . $order_phone . "','" . $order_email . "','" . $c['book_img1'] . "','" . $book_name . "','" . $price . "','" . $author . "','" . $order_status . "')");
+    $insert = mysqli_query(connection(), "INSERT INTO `orders`(`quantity`, `type`, `user_id`, `full_name`, `country`, `address`, `city`, `zip`, `phone`, `email`, `book_img`, `book_name`, `price`, `author`, `book_id`, `status`) VALUES ('" . $c['quantity'] . "','" . $c['type'] . "','" . $c['user_id'] . "','" . $order_name . "','$order_country','" . $order_address . "','" . $order_city . "','$order_zip','" . $order_phone . "','" . $order_email . "','" . $c['book_img1'] . "','" . $book_name . "','" . $price . "','" . $author . "','" . $c['book_id'] . "','" . $order_status . "')");
     if ($insert) {
       $delete = mysqli_query(connection(), "DELETE FROM cart WHERE user_id='" . $_SESSION['user'] . "' AND book_id='" . $c['book_id'] . "'");
       if ($delete) {
@@ -945,132 +933,50 @@ if (isset($_POST['order_name'])) {
         $select = mysqli_query(connection(), "select * from orders where user_id='" . $_SESSION['user'] . "' order by id desc limit 1");
         $data = mysqli_fetch_assoc($select);
         $order_id = $data['id'];
-        $confirmOrderUrl = "http://localhost/READERS-HUB/code.php?orderconfirmation=$order_id";
-        try {
-          //Server settings
-          $mail->SMTPDebug = SMTP::DEBUG_SERVER;                      //Enable verbose debug output
-          $mail->isSMTP();                                            //Send using SMTP
-          $mail->Host       = 'smtp.gmail.com';                     //Set the SMTP server to send through
-          $mail->SMTPAuth   = true;                                   //Enable SMTP authentication
-          $mail->Username   = 'readershub@gmail.com';                     //SMTP username
-          $mail->Password   = 'YOUR_GMAIL_APP_PASSWORD';                               //SMTP password
-          $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;            //Enable implicit TLS encryption
-          $mail->Port       = 465;                                    //TCP port to connect to; use 587 if you have set `SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS`
-
-          //Recipients
-          $mail->setFrom('readershub@gmail.com', 'READERS-HUB');
-          $mail->addAddress("$order_email");     //Add a recipient
-          //Content
-          $mail->isHTML(true);                                  //Set email format to HTML
-          $mail->Subject = 'Confirm Order';
-          $mail->Body    = " <html>
+        $confirmOrderUrl = SITE_URL . 'code.php?orderconfirmation=' . $order_id;
+        $emailBody = <<<HTML
+ <html>
     <head>
         <style>
-            body {
-                font-family: 'Arial', sans-serif;
-                margin: 0;
-                padding: 0;
-                background-color: #f0f8ff;
-            }
-            .container {
-                width: 90%;
-                max-width: 650px;
-                margin: 20px auto;
-                padding: 20px;
-                background-color: #ffffff;
-                border-radius: 10px;
-                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-                border: 1px solid #ddd;
-            }
-            .header {
-                text-align: center;
-                padding: 20px;
-                background-color: #b5653a;  /* Premium Green */
-                color: #ffffff;
-                border-radius: 10px 10px 0 0;
-            }
-            .header h1 {
-                margin: 0;
-                font-size: 24px;
-            }
-            .content {
-                padding: 20px;
-                color: #333;
-                line-height: 1.6;
-            }
-            .content p {
-                margin: 10px 0;
-            }
-            .content b {
-                color: #b5653a;  /* Premium Green */
-            }
-            .cta-button {
-                display: block;
-                width: fit-content;
-                margin: 20px auto;
-                padding: 10px 20px;
-                font-size: 16px;
-                font-weight: bold;
-                color: #b5653a !important;  /* Premium Green */
-                background-color: #ffffff;
-                border: 2px solid #b5653a;  /* Premium Green */
-                border-radius: 5px;
-                text-decoration: none;
-                text-align: center;
-            }
-            .cta-button:hover {
-                background-color: #b5653a;  /* Premium Green */
-                color: #ffffff;
-            }
-            .footer {
-                text-align: center;
-                padding: 15px;
-                font-size: 14px;
-                color: #666;
-                background-color: #f9f9f9;
-                border-radius: 0 0 10px 10px;
-                border-top: 1px solid #ddd;
-            }
-            .footer a {
-                color: #b5653a;  /* Premium Green */
-                text-decoration: none;
-            }
-            .footer a:hover {
-                text-decoration: underline;
-            }
+            body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; background-color: #f0f8ff; }
+            .container { width: 90%; max-width: 650px; margin: 20px auto; padding: 20px; background-color: #ffffff; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); border: 1px solid #ddd; }
+            .header { text-align: center; padding: 20px; background-color: #b5653a; color: #ffffff; border-radius: 10px 10px 0 0; }
+            .header h1 { margin: 0; font-size: 24px; }
+            .content { padding: 20px; color: #333; line-height: 1.6; }
+            .content p { margin: 10px 0; }
+            .content b { color: #b5653a; }
+            .cta-button { display: block; width: fit-content; margin: 20px auto; padding: 10px 20px; font-size: 16px; font-weight: bold; color: #b5653a !important; background-color: #ffffff; border: 2px solid #b5653a; border-radius: 5px; text-decoration: none; text-align: center; }
+            .footer { text-align: center; padding: 15px; font-size: 14px; color: #666; background-color: #f9f9f9; border-radius: 0 0 10px 10px; border-top: 1px solid #ddd; }
         </style>
     </head>
     <body>
         <div class='container'>
-            <div class='header'>
-                <h1>Order Confirmation</h1>
-            </div>
+            <div class='header'><h1>Order Confirmation</h1></div>
             <div class='content'>
-                <p>Dear <b>$order_name</b>,</p>
+                <p>Dear <b>{$order_name}</b>,</p>
                 <p>Thank you for your order! We're excited to let you know that your order has been successfully placed.</p>
-                <p>Book Name: <b>$book_name</b> (Author: <b>$author</b>) </p>
-                <p>Quantity: <b>" . $c['quantity'] . "</b></p>
-                <p>Type: <b>" . $c['type'] . "</b></p>
-                <p>The total amount is: <b>$price</b></p>
-                <p>Your order has been placed on <b>$order_date</b></p>
+                <p>Book Name: <b>{$book_name}</b> (Author: <b>{$author}</b>)</p>
+                <p>Quantity: <b>{$c['quantity']}</b></p>
+                <p>Type: <b>{$c['type']}</b></p>
+                <p>The total amount is: <b>{$price}</b></p>
+                <p>Your order has been placed on <b>{$order_date}</b></p>
                 <h3>Please Confirm Your Order within 1 Hour or Your Order Will be Canceled</h3>
                 <p>To confirm your order and finalize the process, please click the button below:</p>
-                <a href='$confirmOrderUrl' class='cta-button'>Confirm Order</a>
+                <a href='{$confirmOrderUrl}' class='cta-button'>Confirm Order</a>
             </div>
             <div class='footer'>
                 <p>Thank you for shopping with us!</p>
                 <p>Best regards, <br>READERS-HUB</p>
-                <p><a href='https://www.example.com'>Visit our website</a></p>
             </div>
         </div>
     </body>
     </html>
-";
-
-          $mail->send();
+HTML;
+        $res = send_mail($order_email, 'Confirm Order', $emailBody);
+        if ($res === true || $res === 'not_configured') {
           $echo = "success";
-        } catch (Exception $e) {
-          $echo = "Email could not be sent. Mailer Error: {$mail->ErrorInfo}";
+        } else {
+          $echo = "Email could not be sent. Mailer Error: " . $res;
         }
       } else {
         $echo = "failed";

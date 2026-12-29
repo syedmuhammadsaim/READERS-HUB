@@ -37,6 +37,7 @@ CREATE TABLE `books` (
   `book_pdf` varchar(255) DEFAULT NULL,
   `book_img1` varchar(255) DEFAULT NULL,
   `book_img2` varchar(255) DEFAULT NULL,
+  `pdf_file` varchar(255) DEFAULT NULL,
   `after_discount_price` int(11) DEFAULT NULL,
   `pdf_price` int(11) DEFAULT 0,
   `status` varchar(255) DEFAULT NULL
@@ -437,6 +438,7 @@ CREATE TABLE `orders` (
   `book_name` varchar(255) DEFAULT NULL,
   `price` varchar(255) DEFAULT NULL,
   `author` varchar(255) DEFAULT NULL,
+  `book_id` int(11) DEFAULT NULL,
   `status` varchar(255) DEFAULT NULL,
   `date_time` timestamp NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;

@@ -84,6 +84,7 @@
                                                         ?>
                                                             <span><a href="user_profile.php">My Account</a></span>
                                                             <span><a href="orders.php">My Orders</a></span>
+                                                            <span><a href="my_library.php">My Library</a></span>
                                                             <span><a href="logout.php?redirect=<?= $current_page ?>">Logout</a></span>
                                                         <?php
                                                         } else { ?>

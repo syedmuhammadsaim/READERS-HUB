@@ -149,6 +149,10 @@ include 'body_start.php';
 											<input type="number" class="form-control" id="inputpdf_price" placeholder="00.00" name="pdf_price">
 										</div>
 										<div class="col-12">
+											<label for="inputPdfFile" class="form-label">PDF File (optional)</label>
+											<input type="file" class="form-control" id="inputPdfFile" name="pdf_file" accept="application/pdf">
+										</div>
+										<div class="col-12">
 											<label for="inputBookAuthor" class="form-label">Book Author <span class="text-warning">*</span></label>
 											<input type="text" class="form-control" id="inputBookAuthor" placeholder="Enter Book Author" name="book_author">
 										</div>
