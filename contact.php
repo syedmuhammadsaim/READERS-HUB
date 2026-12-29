@@ -15,20 +15,6 @@ include 'body_start.php'; ?>
 <!-- End breadcrumb area -->
 <!-- Start Contact Area -->
 <section class="wn_contact_area bg--white pt--80 pb--80">
-    <div class="google__map pb--80">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12">
-                    <div class="mapouter">
-                        <div class="gmap_canvas">
-                            <iframe id="gmap_canvas" src="https://maps.google.com/maps?q=Gulistan-e-Johar%2C%20Karachi%2C%20Pakistan&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
-                            <a href="https://sites.google.com/view/maps-api-v2/mapv2"></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
     <div class="container">
         <div class="row">
             <div class="col-lg-8 col-12">
