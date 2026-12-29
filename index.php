@@ -84,7 +84,7 @@ include 'body_start.php';
                                 <ul class="add_to_links">
                                     <li><a class="cart" href="cart.html"><i class="bi bi-shopping-bag4"></i></a>
                                     </li>
-                                    <li><a class="wishlist" href="wishlist.html"><i
+                                    <li><a class="wishlist" href="wishlist.php"><i
                                                 class="bi bi-shopping-cart-full"></i></a></li>
                                 </ul>
                             </div>

@@ -852,6 +852,34 @@ if (isset($_POST['addCart_pid'])) {
   }
 }
 
+// add to wishlist
+if (isset($_POST['addWishlist_pid'])) {
+  $pid = $_POST['addWishlist_pid'];
+  $addWishlist_user = $_POST['addWishlist_user'];
+  $check = mysqli_query(connection(), "SELECT * FROM wishlist WHERE book_id='$pid' AND user_id='$addWishlist_user'");
+  if (mysqli_num_rows($check) > 0) {
+    echo "exists";
+  } else {
+    $sql = mysqli_query(connection(), "INSERT INTO wishlist (book_id,user_id) VALUES('$pid','$addWishlist_user')");
+    if ($sql) {
+      echo "success";
+    } else {
+      echo "failed";
+    }
+  }
+}
+
+// delete wishlist item
+if (isset($_POST['delete_wishlist_data'])) {
+  $wid = $_POST['delete_wishlist_data'];
+  $sql = mysqli_query(connection(), "DELETE FROM wishlist WHERE id='$wid'");
+  if ($sql) {
+    echo "success";
+  } else {
+    echo "failed";
+  }
+}
+
 // CART COUNT
 if (isset($_POST['cartcount'])) {
   if (isset($_SESSION['user'])) {

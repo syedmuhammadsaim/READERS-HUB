@@ -57,7 +57,7 @@
                             <li class="shop_search"><a class="search__active" href="#"></a></li>
                             <?php if (isset($_SESSION['user'])) {
                             ?>
-                            <li class="wishlist"><a href="wishlist.html"></a></li>
+                            <li class="wishlist"><a href="wishlist.php"></a></li>
                             <?php
                             }else{
                             ?>

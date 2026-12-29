@@ -356,5 +356,54 @@ include 'body_end.php';
                 $('#qty').val(quantity);
             })
         })
+
+        $('.wishlist').on('click', function(e) {
+            e.preventDefault();
+            var pid = <?= $_GET['pid'] ?>;
+            var user = "<?php if (isset($_SESSION['user'])) {
+                           echo $_SESSION['user'];
+                        } else {
+                            echo "false";
+                        } ?>";
+            if (user == "false") {
+                Swal.fire({
+                    icon: "warning",
+                    title: "Oops...",
+                    text: "Please Login First",
+                    timer: 1500,
+                    toast: true
+                });
+                return;
+            }
+            $.ajax({
+                url: "code.php",
+                method: "POST",
+                data: {
+                    addWishlist_pid: pid,
+                    addWishlist_user: user
+                },
+                success: function(data) {
+                    if (data == "success") {
+                        Swal.fire({
+                            icon: "success",
+                            title: "Success",
+                            text: "Product added to wishlist",
+                            timer: 1500,
+                            toast: true
+                        });
+                    } else if (data == "exists") {
+                        Swal.fire({
+                            icon: "info",
+                            title: "Already in wishlist",
+                            text: "This product is already in your wishlist",
+                            timer: 1500,
+                            toast: true
+                        });
+                    } else {
+                        alert(data);
+                    }
+                }
+            })
+        })
     </script>
 <?php include 'footer.php'; ?>
