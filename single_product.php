@@ -61,7 +61,7 @@ $des = mysqli_fetch_assoc(mysqli_query(connection(), "select * from books where 
                                 </div>
                                 <div class="box-tocart d-flex ">
                                     <div class="addtocart__actions ">
-                                        <button class="tocart" type="sbutton" title="Add to Cart" id="addtocart">Add to Cart
+                                        <button class="tocart" type="button" title="Add to Cart" id="addtocart">Add to Cart
                                         </button>
                                     </div>
 
@@ -270,6 +270,7 @@ $des = mysqli_fetch_assoc(mysqli_query(connection(), "select * from books where 
 <?php
 include 'body_end.php';
 ?>
+<script src="js/vendor/jquery.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 <script>
         $(document).ready(function() {
