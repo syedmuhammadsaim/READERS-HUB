@@ -22,25 +22,15 @@ h1, h2, h3, h4, p {
 .about-us {
     padding: 60px 20px 40px;
     background-color: #faf6f0;
-    text-align: center;
     margin-bottom: 0;
-}
-
-.about-us h1 {
-    font-size: 34px;
-    color: #2b1d16;
-    margin-bottom: 24px;
-    letter-spacing: 1px;
 }
 
 .about-us .library-image {
     width: 100%;
-    max-width: 880px;
-    height: 380px;
+    height: 360px;
     object-fit: cover;
     border-radius: 16px;
     box-shadow: 0 14px 34px rgba(43, 29, 22, 0.18);
-    margin: 0 auto 28px;
     display: block;
 }
 
@@ -48,9 +38,8 @@ h1, h2, h3, h4, p {
     font-size: 16px;
     color: #4a3a30;
     line-height: 1.8;
-    margin: 12px auto;
-    max-width: 880px;
-    text-align: center;
+    margin: 0 0 14px;
+    text-align: left;
 }
 
 /* Why Section */
@@ -247,21 +236,27 @@ font-size: 22px;
 <!-- End breadcrumb area -->
 <!-- Start About Area -->
 <div class="about-us">
-    <h1>About Us</h1>
-    <img src="Images/pexels-repuding-12064.jpg"
-        alt="Library Image"
-        class="library-image">
-
-    <p>
-        Welcome to READERS-HUB, an online bookstore built for book lovers in Pakistan. We offer a hand-picked
-        collection of real books across many genres, from thrilling novels and timeless classics to non-fiction,
-        self-help and children's books.
-    </p>
-    <p>
-        Our goal is simple: to connect every reader with their next great book. Browse easily, find honest
-        recommendations, and order online from anywhere in Pakistan, with your books delivered to your door.
-        Join our growing community of readers and discover the joy of reading with READERS-HUB.
-    </p>
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+                <img src="Images/pexels-repuding-12064.jpg"
+                    alt="Library Image"
+                    class="library-image">
+            </div>
+            <div class="col-lg-6 col-md-12">
+                <p>
+                    Welcome to READERS-HUB, an online bookstore built for book lovers in Pakistan. We offer a hand-picked
+                    collection of real books across many genres, from thrilling novels and timeless classics to non-fiction,
+                    self-help and children's books.
+                </p>
+                <p>
+                    Our goal is simple: to connect every reader with their next great book. Browse easily, find honest
+                    recommendations, and order online from anywhere in Pakistan, with your books delivered to your door.
+                    Join our growing community of readers and discover the joy of reading with READERS-HUB.
+                </p>
+            </div>
+        </div>
+    </div>
 </div>
 <div class="about-why">
 <div class="container">
