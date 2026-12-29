@@ -47,32 +47,34 @@ CREATE TABLE `books` (
 --
 
 /*M!999999\- enable the sandbox mode */ 
-INSERT INTO `books` VALUES
-(1,'The Silent Patient','A famous painter is accused of murdering her husband and never speaks again. A criminal psychotherapist is determined to find out why.',1800,'Alex Michaelides','MysteryThriller','no','book-front-the-silent-patient.jpg','book-back-the-silent-patient.jpg',1450,0,'In Stock'),
-(2,'The Song of Achilles','Greece in the age of heroes. A prince and a gifted warrior form a bond that changes the course of a war.',2000,'Madeline Miller','Fantasy','no','book-front-the-song-of-achilles.jpg','book-back-the-song-of-achilles.jpg',1600,0,'In Stock'),
-(3,'The Great Gatsby','New York, 1922. A mysterious millionaire throws lavish parties and waits for one guest who never comes.',1500,'F. Scott Fitzgerald','Historical Fiction','no','book-front-the-great-gatsby.jpg','book-back-the-great-gatsby.jpg',1150,0,'In Stock'),
-(4,'1984','In a world ruled by constant surveillance, one man dares to think for himself. A classic warning about power and freedom.',1400,'George Orwell','Science Fiction','no','book-front-1984.jpg','book-back-1984.jpg',1100,0,'In Stock'),
-(5,'Dracula','A young lawyer travels to Transylvania to meet a client. The castle hides a dark secret that will terrify London.',1800,'Bram Stoker','Horror','no','book-front-dracula.jpg','book-back-dracula.jpg',1450,0,'In Stock'),
-(6,'The Alchemist','A shepherd boy travels from Spain to Egypt in search of treasure. His journey teaches him to listen to his heart.',1300,'Paulo Coelho','Non-fiction','no','book-front-the-alchemist.jpg','book-back-the-alchemist.jpg',999,0,'In Stock'),
-(7,'Pride and Prejudice','A witty tale of love and misunderstanding. Elizabeth Bennet must look past pride and prejudice to find her own happiness.',1400,'Jane Austen','Romance','no','book-front-pride-and-prejudice.jpg','book-back-pride-and-prejudice.jpg',1150,0,'In Stock'),
-(8,'Jane Eyre','A governess with a strong will falls for her mysterious employer. A dark secret inside the old house threatens their love.',1500,'Charlotte Bronte','Romance','no','book-front-jane-eyre.jpg','book-back-jane-eyre.jpg',1200,0,'In Stock'),
-(9,'The Catcher in the Rye','A restless teenager leaves school and wanders New York City. He searches for meaning and honesty in a world he finds fake.',1300,'J. D. Salinger','Young Adult (YA)','no','book-front-the-catcher-in-the-rye.jpg','book-back-the-catcher-in-the-rye.jpg',1050,0,'In Stock'),
-(10,'Anne of Green Gables','A lively orphan girl arrives at a farm and wins over everyone she meets. A warm story about growing up and belonging.',1200,'L. M. Montgomery','Young Adult (YA)','no','book-front-anne-of-green-gables.jpg','book-back-anne-of-green-gables.jpg',950,0,'In Stock'),
-(11,'Treasure Island','A young boy finds a map to buried gold. He joins a ship full of pirates, danger and adventure.',1350,'Robert Louis Stevenson','Young Adult (YA)','no','book-front-treasure-island.jpg','book-back-treasure-island.jpg',1100,0,'In Stock'),
-(12,'The Time Machine','A scientist builds a machine that travels through time. Far in the future he finds a strange and frightening world.',1250,'H. G. Wells','Science Fiction','no','book-front-the-time-machine.jpg','book-back-the-time-machine.jpg',999,0,'In Stock'),
-(13,'Dune','A young heir moves to a desert planet that holds the most valuable resource in the universe. A story of power, survival and destiny.',2200,'Frank Herbert','Science Fiction','no','book-front-dune.jpg','book-back-dune.jpg',1799,0,'In Stock'),
-(14,'Frankenstein','A young scientist creates life from dead parts. His creature is alone and angry, and the hunt for revenge begins.',1450,'Mary Shelley','Science Fiction','no','book-front-frankenstein.jpg','book-back-frankenstein.jpg',1199,0,'In Stock'),
-(15,'The Hobbit','A quiet hobbit is pulled into a quest with dwarves and a wizard. He must face trolls, goblins, a dragon and his own fear.',1900,'J. R. R. Tolkien','Fantasy','no','book-front-the-hobbit.jpg','book-back-the-hobbit.jpg',1550,0,'In Stock'),
-(16,'Alice\'s Adventures in Wonderland','A girl falls down a rabbit hole into a strange world. There she meets odd creatures and a queen who loves to shout.',1300,'Lewis Carroll','Fantasy','no','book-front-alice-s-adventures-in-wonderland.jpg','book-back-alice-s-adventures-in-wonderland.jpg',1050,0,'In Stock'),
-(17,'The Haunting of Hill House','Four people stay in a lonely old house for a study. The house has a mind of its own, and it does not want them to leave.',1600,'Shirley Jackson','Horror','no','book-front-the-haunting-of-hill-house.jpg','book-back-the-haunting-of-hill-house.jpg',1299,0,'In Stock'),
-(18,'The Picture of Dorian Gray','A young man wishes that his portrait would age instead of him. His wish comes true and his life turns dark.',1400,'Oscar Wilde','Horror','no','book-front-the-picture-of-dorian-gray.jpg','book-back-the-picture-of-dorian-gray.jpg',1150,0,'In Stock'),
-(19,'The Hound of the Baskervilles','A giant ghost hound is said to haunt the Baskerville family. Sherlock Holmes must solve the case before the next heir dies.',1500,'Arthur Conan Doyle','MysteryThriller','no','book-front-the-hound-of-the-baskervilles.jpg','book-back-the-hound-of-the-baskervilles.jpg',1200,0,'In Stock'),
-(20,'Murder on the Orient Express','A train is stopped by snow in the middle of the night. A passenger is found dead, and a detective has one day to find the killer.',1600,'Agatha Christie','MysteryThriller','no','book-front-murder-on-the-orient-express.jpg','book-back-murder-on-the-orient-express.jpg',1250,0,'In Stock'),
-(21,'Gone Girl','A woman disappears on her wedding anniversary. Her husband becomes the main suspect, but nothing is what it seems.',1700,'Gillian Flynn','MysteryThriller','no','book-front-gone-girl.jpg','book-back-gone-girl.jpg',1350,0,'In Stock'),
-(22,'Sapiens','A short history of humankind. From the first human tribes to the world of today, this book asks how we got here.',2100,'Yuval Noah Harari','Non-fiction','no','book-front-sapiens.jpg','book-back-sapiens.jpg',1699,0,'In Stock'),
-(23,'The Diary of a Young Girl','A girl hides with her family during World War II. Her diary shows her hope, fear and courage.',1400,'Anne Frank','Non-fiction','no','book-front-the-diary-of-a-young-girl.jpg','book-back-the-diary-of-a-young-girl.jpg',1099,0,'In Stock'),
-(24,'Atomic Habits','Small changes can lead to big results. This book shows simple ways to build good habits and break bad ones.',2200,'James Clear','Self-HelpPersonal Development','no','book-front-atomic-habits.jpg','book-back-atomic-habits.jpg',1750,0,'In Stock'),
-(25,'The Book Thief','A girl in wartime Germany steals books and shares them with her neighbors. A story about words and the power of kindness.',1800,'Markus Zusak','Historical Fiction','no','book-front-the-book-thief.jpg','book-back-the-book-thief.jpg',1450,0,'In Stock');
+INSERT INTO `books` (id,book_name,book_des,book_price,book_author,book_category,book_pdf,book_img1,book_img2,after_discount_price,pdf_price,status) VALUES
+(1,'Steve Jobs','The exclusive biography of Apple co-founder Steve Jobs, based on forty interviews with Jobs and hundreds of others.',2500,'Walter Isaacson','Biography','no','book-front-steve-jobs.jpg','book-back-steve-jobs.jpg',1999,0,'In Stock'),
+(2,'Becoming','The memoir of former First Lady Michelle Obama, from her childhood in Chicago to her years in the White House.',2200,'Michelle Obama','Biography','no','book-front-becoming.jpg','book-back-becoming.jpg',1750,0,'In Stock'),
+(3,'Long Walk to Freedom','Nelson Mandela autobiography: his childhood, his fight against apartheid, and twenty-seven years in prison.',2000,'Nelson Mandela','Biography','no','book-front-long-walk-to-freedom.jpg','book-back-long-walk-to-freedom.jpg',1599,0,'In Stock'),
+(4,'Charlotte''s Web','A spider named Charlotte saves a pig named Wilbur with her web. A timeless story of friendship.',1200,'E. B. White','Children Books','no','book-front-charlottes-web.jpg','book-back-charlottes-web.jpg',950,0,'In Stock'),
+(5,'The Very Hungry Caterpillar','A caterpillar eats through many foods and becomes a butterfly. A classic for young readers.',900,'Eric Carle','Children Books','no','book-front-the-very-hungry-caterpillar.jpg','book-back-the-very-hungry-caterpillar.jpg',700,0,'In Stock'),
+(6,'Matilda','A gifted girl with terrible parents and a cruel headmistress discovers she has special powers.',1300,'Roald Dahl','Children Books','no','book-front-matilda.jpg','book-back-matilda.jpg',1050,0,'In Stock'),
+(7,'To Kill a Mockingbird','A lawyer defends a Black man accused of a crime in the American South. A story of justice and courage.',1500,'Harper Lee','Classics','no','book-front-to-kill-a-mockingbird.jpg','book-back-to-kill-a-mockingbird.jpg',1199,0,'In Stock'),
+(8,'Lord of the Flies','Boys stranded on an island try to govern themselves. Order slowly gives way to savagery.',1300,'William Golding','Classics','no','book-front-lord-of-the-flies.jpg','book-back-lord-of-the-flies.jpg',1050,0,'In Stock'),
+(9,'Moby-Dick','Captain Ahab hunts the white whale that took his leg. A tale of obsession and the sea.',1600,'Herman Melville','Classics','no','book-front-moby-dick.jpg','book-back-moby-dick.jpg',1299,0,'In Stock'),
+(10,'The Girl with the Dragon Tattoo','A journalist and a hacker investigate a forty-year-old disappearance in a wealthy Swedish family.',1800,'Stieg Larsson','Crime and Detective','no','book-front-the-girl-with-the-dragon-tattoo.jpg','book-back-the-girl-with-the-dragon-tattoo.jpg',1450,0,'In Stock'),
+(11,'And Then There Were None','Ten strangers are invited to an island. One by one they die, matching a nursery rhyme.',1400,'Agatha Christie','Crime and Detective','no','book-front-and-then-there-were-none.jpg','book-back-and-then-there-were-none.jpg',1150,0,'In Stock'),
+(12,'In Cold Blood','The true story of a brutal murder in Kansas and the men who committed it.',1700,'Truman Capote','Crime and Detective','no','book-front-in-cold-blood.jpg','book-back-in-cold-blood.jpg',1399,0,'In Stock'),
+(13,'The Sun and Her Flowers','A collection of poems about growth, healing, and the journey of becoming.',1200,'Rupi Kaur','Poetry','no','book-front-the-sun-and-her-flowers.jpg','book-back-the-sun-and-her-flowers.jpg',950,0,'In Stock'),
+(14,'Leaves of Grass','Whitman great collection of free verse celebrating the self, nature, and America.',1100,'Walt Whitman','Poetry','no','book-front-leaves-of-grass.jpg','book-back-leaves-of-grass.jpg',899,0,'In Stock'),
+(15,'Milk and Honey','Poems about survival, love, loss, and femininity, divided into four chapters.',1200,'Rupi Kaur','Poetry','no','book-front-milk-and-honey.jpg','book-back-milk-and-honey.jpg',950,0,'In Stock'),
+(16,'Thinking, Fast and Slow','How two systems of thought, fast and slow, shape our judgments and decisions.',2000,'Daniel Kahneman','Psychology','no','book-front-thinking-fast-and-slow.jpg','book-back-thinking-fast-and-slow.jpg',1599,0,'In Stock'),
+(17,'Man''s Search for Meaning','A psychiatrist memoir of surviving the Holocaust and his theory of finding meaning in suffering.',1300,'Viktor E. Frankl','Psychology','no','book-front-mans-search-for-meaning.jpg','book-back-mans-search-for-meaning.jpg',1050,0,'In Stock'),
+(18,'The Power of Habit','How habits work and how they can be changed in life, business, and society.',1600,'Charles Duhigg','Psychology','no','book-front-the-power-of-habit.jpg','book-back-the-power-of-habit.jpg',1299,0,'In Stock'),
+(19,'The Innovators','The story of the people who created the computer and the internet.',2100,'Walter Isaacson','Technology','no','book-front-the-innovators.jpg','book-back-the-innovators.jpg',1699,0,'In Stock'),
+(20,'Clean Code','A handbook of agile software craftsmanship with practical rules for writing clean code.',2300,'Robert C. Martin','Technology','no','book-front-clean-code.jpg','book-back-clean-code.jpg',1899,0,'In Stock'),
+(21,'The Phoenix Project','A novel about IT, DevOps, and helping a company win through technology.',1900,'Gene Kim','Technology','no','book-front-the-phoenix-project.jpg','book-back-the-phoenix-project.jpg',1550,0,'In Stock'),
+(22,'Into the Wild','The true story of a young man who abandoned his possessions and walked into the Alaskan wilderness.',1400,'Jon Krakauer','Travel','no','book-front-into-the-wild.jpg','book-back-into-the-wild.jpg',1150,0,'In Stock'),
+(23,'Eat Pray Love','A woman journey through Italy, India, and Indonesia after a difficult divorce.',1500,'Elizabeth Gilbert','Travel','no','book-front-eat-pray-love.jpg','book-back-eat-pray-love.jpg',1199,0,'In Stock'),
+(24,'Vagabonding','An uncommon guide to the art of long-term world travel.',1300,'Rolf Potts','Travel','no','book-front-vagabonding.jpg','book-back-vagabonding.jpg',1050,0,'In Stock'),
+(25,'Rich Dad Poor Dad','Lessons about money and investing learned from two fathers with different views on wealth.',1500,'Robert T. Kiyosaki','Business and Economics','no','book-front-rich-dad-poor-dad.jpg','book-back-rich-dad-poor-dad.jpg',1199,0,'In Stock'),
+(26,'The Lean Startup','How to build a successful startup using continuous innovation and validated learning.',1800,'Eric Ries','Business and Economics','no','book-front-the-lean-startup.jpg','book-back-the-lean-startup.jpg',1450,0,'In Stock'),
+(27,'Thinking in Bets','How to make smarter decisions when you do not have all the facts.',1600,'Annie Duke','Business and Economics','no','book-front-thinking-in-bets.jpg','book-back-thinking-in-bets.jpg',1299,0,'In Stock');
 
 -- --------------------------------------------------------
 
@@ -103,16 +105,16 @@ CREATE TABLE `categories` (
 -- Dumping data for table `categories`
 --
 
-INSERT INTO `categories` (`id`, `category_name`) VALUES
-(13, 'Fantasy'),
-(14, 'Historical Fiction'),
-(15, 'Horror'),
-(16, 'MysteryThriller'),
-(17, 'Non-fiction'),
-(18, 'Romance'),
-(19, 'Science Fiction'),
-(20, 'Self-HelpPersonal Development'),
-(21, 'Young Adult (YA)');
+INSERT INTO `categories` (id, category_name) VALUES
+(1,'Biography'),
+(2,'Children Books'),
+(3,'Classics'),
+(4,'Crime and Detective'),
+(5,'Poetry'),
+(6,'Psychology'),
+(7,'Technology'),
+(8,'Travel'),
+(9,'Business and Economics');
 
 -- --------------------------------------------------------
 
