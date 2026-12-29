@@ -150,10 +150,14 @@ body {
 }
 
 #wn__footer {
-    margin-top: 24px !important;
+    margin-top: 16px !important;
 }
 
 /* Reduce empty space above footer on product page */
+.maincontent.pb--55 {
+    padding-bottom: 20px !important;
+}
+
 .wn__related__product {
     padding-bottom: 10px;
 }
