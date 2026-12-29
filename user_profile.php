@@ -93,7 +93,7 @@ if (!$data) {
 
 $profileImg = !empty($data['profile_image']) ? 'Images/profile_images/' . $data['profile_image'] : 'Images/main_images/user_icon.png';
 ?>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
 <style>
     .profile-wrap { padding: 130px 15px 60px; background: #faf6f0; position: relative; z-index: 1; }
     .profile-card { background: #fff; border-radius: 14px; box-shadow: 0 4px 14px rgba(43,28,21,.08); overflow: hidden; }
@@ -128,12 +128,12 @@ $profileImg = !empty($data['profile_image']) ? 'Images/profile_images/' . $data[
                         <form method="POST" enctype="multipart/form-data" class="upload-form">
                             <input type="hidden" name="upload_user_id" value="<?php echo $data['user_id']; ?>">
                             <div class="form-group mb-2">
-                                <input type="file" name="profile_image" class="form-control-file" accept="image/*" required>
+                                <input type="file" name="profile_image" class="form-control" accept="image/*" required>
                             </div>
                             <button type="submit" name="upload_image" class="btn btn-gold btn-block btn-sm">Upload Photo</button>
                         </form>
                         <hr>
-                        <button class="btn btn-danger btn-block btn-sm" data-toggle="modal" data-target="#delete_<?php echo $data['user_id']; ?>">Delete Account</button>
+                        <button class="btn btn-danger btn-block btn-sm" data-bs-toggle="modal" data-bs-target="#delete_<?php echo $data['user_id']; ?>">Delete Account</button>
                     </div>
                 </div>
             </div>
@@ -142,7 +142,7 @@ $profileImg = !empty($data['profile_image']) ? 'Images/profile_images/' . $data[
                     <div class="profile-body">
                         <div class="d-flex justify-content-between align-items-center mb-3">
                             <h4 style="color:#2b1c15; margin:0;">My Account</h4>
-                            <button class="btn btn-brown btn-sm" data-toggle="modal" data-target="#update_<?php echo $data['user_id']; ?>">Edit Profile</button>
+                            <button class="btn btn-brown btn-sm" data-bs-toggle="modal" data-bs-target="#update_<?php echo $data['user_id']; ?>">Edit Profile</button>
                         </div>
                         <div class="info-row"><div class="info-label">Full Name</div><div class="info-value"><?php echo htmlspecialchars($data['name']); ?></div></div>
                         <div class="info-row"><div class="info-label">Email</div><div class="info-value"><?php echo htmlspecialchars($data['email']); ?></div></div>
@@ -163,7 +163,7 @@ $profileImg = !empty($data['profile_image']) ? 'Images/profile_images/' . $data[
             <div class="modal-content">
                 <div class="modal-header" style="background:#2b1c15; color:#faf6f0;">
                     <h5 class="modal-title">Edit Profile</h5>
-                    <button type="button" class="close text-light" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body">
                     <input type="hidden" name="update_id" value="<?php echo $data['user_id']; ?>">
@@ -189,7 +189,7 @@ $profileImg = !empty($data['profile_image']) ? 'Images/profile_images/' . $data[
                     </div>
                 </div>
                 <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
                     <button type="submit" name="update_profile" class="btn btn-success">Save Changes</button>
                 </div>
             </div>
@@ -204,7 +204,7 @@ $profileImg = !empty($data['profile_image']) ? 'Images/profile_images/' . $data[
             <div class="modal-content">
                 <div class="modal-header bg-danger">
                     <h5 class="modal-title text-white">Delete Account</h5>
-                    <button type="button" class="close text-white" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body">
                     <p class="text-danger">Are you sure you want to delete your account? This action cannot be undone.</p>
@@ -215,7 +215,7 @@ $profileImg = !empty($data['profile_image']) ? 'Images/profile_images/' . $data[
                     <input type="hidden" name="user_id" value="<?php echo $data['user_id']; ?>">
                 </div>
                 <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
                     <button type="submit" name="delete_account" class="btn btn-danger">Delete Account</button>
                 </div>
             </div>
@@ -227,4 +227,3 @@ $profileImg = !empty($data['profile_image']) ? 'Images/profile_images/' . $data[
 include 'body_end.php';
 include 'footer.php';
 ?>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.bundle.min.js"></script>
