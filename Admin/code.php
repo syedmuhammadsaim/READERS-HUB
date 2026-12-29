@@ -186,7 +186,22 @@ if (isset($_POST['update_book_title'])) {
     $category = $_POST['book_category'];
     $front_image = $_FILES['front_image']['name'];
     $back_image = $_FILES['back_image']['name'];
+    $pdf_file = isset($_FILES['pdf_file']) ? $_FILES['pdf_file']['name'] : '';
     $extentions = array("jpg", "jpeg", "png", "webp", "JPG", "JPEG", "PNG", "WEBP");
+    if (!empty($pdf_file)) {
+        $pdf_ext = strtolower(pathinfo($pdf_file, PATHINFO_EXTENSION));
+        if ($pdf_ext !== 'pdf') {
+            echo "extention_error";
+            exit;
+        }
+        $pdf_file = mysqli_real_escape_string(connection(), $pdf_file);
+    }
+    $pdf_file_sql = '';
+    if (!empty($pdf_file)) {
+        $pdf_file_sql = ", pdf_file='$pdf_file'";
+    } else if ($pdf == 'no') {
+        $pdf_file_sql = ', pdf_file=NULL';
+    }
     $olddata = mysqli_fetch_assoc(mysqli_query(connection(), "SELECT * FROM books WHERE id='$book_id'"));
     // validation
     if (empty($book_title) || empty($book_description) || empty($book_author) || empty($orignal_price) || empty($discounted_price)) {
@@ -202,9 +217,9 @@ if (isset($_POST['update_book_title'])) {
             echo "extention_error";
         } else {
             if ($pdf == "yes") {
-                $sql = "UPDATE books SET book_name='$book_title', book_des='$book_description', book_author='$book_author', book_price='$orignal_price', after_discount_price='$discounted_price', book_pdf='$pdf', pdf_price='$_POST[pdf_price]', book_category='$category' , book_img1='$front_image',book_img2='$back_image',status='$status' WHERE id = '$book_id'";
+                $sql = "UPDATE books SET book_name='$book_title', book_des='$book_description', book_author='$book_author', book_price='$orignal_price', after_discount_price='$discounted_price', book_pdf='$pdf', pdf_price='$_POST[pdf_price]', book_category='$category' , book_img1='$front_image',book_img2='$back_image'$pdf_file_sql,status='$status' WHERE id = '$book_id'";
             } else {
-                $sql = "UPDATE books SET book_name='$book_title', book_des='$book_description', book_author='$book_author', book_price='$orignal_price', after_discount_price='$discounted_price', book_category='$category' , book_img1='$front_image',book_img2='$back_image',status='$status' WHERE id = '$book_id'";
+                $sql = "UPDATE books SET book_name='$book_title', book_des='$book_description', book_author='$book_author', book_price='$orignal_price', after_discount_price='$discounted_price', book_category='$category' , book_img1='$front_image',book_img2='$back_image'$pdf_file_sql,status='$status' WHERE id = '$book_id'";
             }
             $result = mysqli_query(connection(), $sql);
 
@@ -213,6 +228,12 @@ if (isset($_POST['update_book_title'])) {
                 unlink("../Images/books_images/" . $olddata['book_img2']);
                 if (move_uploaded_file($_FILES['front_image']['tmp_name'], "../Images/books_images/" . $front_image)) {
                     if (move_uploaded_file($_FILES['back_image']['tmp_name'], "../Images/books_images/" . $back_image)) {
+                        if (!empty($pdf_file) && isset($_FILES['pdf_file']) && $_FILES['pdf_file']['error'] === 0) {
+                            if (!empty($olddata['pdf_file'])) { @unlink("../Images/books_pdf/" . $olddata['pdf_file']); }
+                            if (!move_uploaded_file($_FILES['pdf_file']['tmp_name'], "../Images/books_pdf/" . $_FILES['pdf_file']['name'])) { echo "image_error"; exit; }
+                        } else if ($pdf == 'no' && !empty($olddata['pdf_file'])) {
+                            @unlink("../Images/books_pdf/" . $olddata['pdf_file']);
+                        }
                         echo "success";
                     } else {
                         echo "image_error";
@@ -228,13 +249,19 @@ if (isset($_POST['update_book_title'])) {
         echo "both_img_required";
     } else {
         if ($pdf == "yes") {
-            $sql = "UPDATE books SET book_name='$book_title', book_des='$book_description', book_author='$book_author', book_price='$orignal_price', after_discount_price='$discounted_price', book_pdf='$pdf', pdf_price='$_POST[pdf_price]', book_category='$category', status='$status' WHERE id = '$book_id'";
+            $sql = "UPDATE books SET book_name='$book_title', book_des='$book_description', book_author='$book_author', book_price='$orignal_price', after_discount_price='$discounted_price', book_pdf='$pdf', pdf_price='$_POST[pdf_price]', book_category='$category', status='$status'$pdf_file_sql WHERE id = '$book_id'";
         } else {
-            $sql = "UPDATE books SET book_name='$book_title', book_des='$book_description', book_author='$book_author', book_price='$orignal_price', after_discount_price='$discounted_price', book_pdf='$pdf' , pdf_price='0', book_category='$category', status='$status' WHERE id = '$book_id'";
+            $sql = "UPDATE books SET book_name='$book_title', book_des='$book_description', book_author='$book_author', book_price='$orignal_price', after_discount_price='$discounted_price', book_pdf='$pdf' , pdf_price='0', book_category='$category', status='$status'$pdf_file_sql WHERE id = '$book_id'";
         }
         $result = mysqli_query(connection(), $sql);
 
         if ($result) {
+            if (!empty($pdf_file) && isset($_FILES['pdf_file']) && $_FILES['pdf_file']['error'] === 0) {
+                if (!empty($olddata['pdf_file'])) { @unlink("../Images/books_pdf/" . $olddata['pdf_file']); }
+                if (!move_uploaded_file($_FILES['pdf_file']['tmp_name'], "../Images/books_pdf/" . $_FILES['pdf_file']['name'])) { echo "image_error"; exit; }
+            } else if ($pdf == 'no' && !empty($olddata['pdf_file'])) {
+                @unlink("../Images/books_pdf/" . $olddata['pdf_file']);
+            }
             echo "success";
         } else {
             echo "failed";
