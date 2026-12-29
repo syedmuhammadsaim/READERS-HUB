@@ -223,13 +223,13 @@ body {
     margin-top: 16px !important;
 }
 
-/* Reduce empty space above footer on product page */
+/* Keep space above footer so content is not overlapped */
 .maincontent.pb--55 {
-    padding-bottom: 0 !important;
+    padding-bottom: 55px !important;
 }
 
 .wn__related__product {
-    padding-bottom: 0;
+    padding-bottom: 50px;
 }
 
 /* Home slider banner: slightly bigger banner */

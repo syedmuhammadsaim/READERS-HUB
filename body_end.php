@@ -1,5 +1,5 @@
 <!-- Footer Area -->
-<footer id="wn__footer" class="footer__area" style="background:linear-gradient(135deg,#241812 0%,#3d281b 55%,#5a3a24 100%); color:#efe4d8; margin-top:40px; padding:0; height:auto; min-height:0; border-top:3px solid #d9a05b;">
+<footer id="wn__footer" class="footer__area" style="background:linear-gradient(135deg,#241812 0%,#3d281b 55%,#5a3a24 100%); color:#efe4d8; margin-top:80px; padding:0; height:auto; min-height:0; border-top:3px solid #d9a05b;">
     <div style="max-width:1100px; margin:0 auto; padding:22px 20px 16px; display:flex; flex-wrap:wrap; align-items:flex-start; justify-content:space-between; gap:20px;">
         <div style="max-width:320px;">
             <a href="index.php" style="display:inline-block;">
