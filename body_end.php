@@ -19,7 +19,7 @@
     </div>
     <div style="border-top:1px solid rgba(255,255,255,0.12);">
         <div style="max-width:1100px; margin:0 auto; padding:10px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; font-size:12px; color:#b9a99b;">
-            <span>&copy; 2024 READERS-HUB. All Rights Reserved. | <a href="Admin/index.php" target="_blank" style="color:#d9a05b; text-decoration:none;">Admin</a></span>
+            <span>&copy; 2024 READERS-HUB. All Rights Reserved.</span>
             <span style="display:flex; flex-wrap:wrap; gap:16px;">
                 <a href="mailto:<?php echo $main['email']; ?>" style="color:#b9a99b; text-decoration:none;"><?php echo $main['email']; ?></a>
                 <span><?php echo $main['phone']; ?></span>
