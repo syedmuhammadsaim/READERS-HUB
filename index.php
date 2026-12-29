@@ -13,9 +13,9 @@ include 'body_start.php';
                 <div class="col-lg-12">
                     <div class="slider__content">
                         <div class="contentbox">
-                            <h2>Buy <span>your </span></h2>
-                            <h2>favourite <span>Book </span></h2>
-                            <h2>from <span>Here </span></h2>
+                            <h2>Discover <span>your </span></h2>
+                            <h2>next great <span>read </span></h2>
+                            <h2>at <span>READERS-HUB </span></h2>
                             <a class="shopbtn" href="shop.php">shop now</a>
                         </div>
                     </div>
@@ -31,10 +31,10 @@ include 'body_start.php';
                 <div class="col-lg-12">
                     <div class="slider__content">
                         <div class="contentbox">
-                            <h2>Buy <span>your </span></h2>
-                            <h2>favourite <span>Book </span></h2>
-                            <h2>from <span>Here </span></h2>
-                            <a class="shopbtn" href="shop.php">shop now</a>
+                            <h2>Real <span>books </span></h2>
+                            <h2>for every <span>reader </span></h2>
+                            <h2>in <span>Pakistan </span></h2>
+                            <a class="shopbtn" href="shop.php">browse books</a>
                         </div>
                     </div>
                 </div>

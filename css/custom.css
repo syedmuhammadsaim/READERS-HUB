@@ -159,6 +159,31 @@ body {
     margin-top: auto !important;
 }
 
+/* Home slider banner: new background image + readable text */
+.slider-area .slide.bg-image--1,
+.slider-area .slide.bg-image--7 {
+    background-image: linear-gradient(90deg, rgba(30, 16, 20, 0.78) 0%, rgba(30, 16, 20, 0.45) 42%, rgba(30, 16, 20, 0.05) 70%), url(../Images/bg/slide-readershub.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.slider-area .slide .slider__content h2 {
+    color: #fff;
+    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35);
+}
+
+.slider-area .slide .slider__content h2 span {
+    color: #e3a15f;
+}
+
+.slider-area .slide .slider__content a.shopbtn {
+    background: #fff;
+    color: #2b1d16;
+    padding: 0 26px;
+    border-radius: 4px;
+}
+
 /* Search popup: compact search bar */
 .minisearch .field__search {
     max-width: 360px;
