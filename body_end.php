@@ -34,7 +34,12 @@
 <!-- //Main wrapper -->
 <script>
     if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
-    window.scrollTo(0, 0);
+    function scrollToTopNow() { window.scrollTo(0, 0); document.documentElement.scrollTop = 0; if (document.body) document.body.scrollTop = 0; }
+    scrollToTopNow();
+    window.addEventListener('load', scrollToTopNow);
+    window.addEventListener('pageshow', scrollToTopNow);
+    setTimeout(scrollToTopNow, 100);
+    setTimeout(scrollToTopNow, 500);
 </script>
 
 <!-- JS Files -->
