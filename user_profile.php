@@ -95,7 +95,7 @@ $profileImg = !empty($data['profile_image']) ? 'Images/profile_images/' . $data[
 ?>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" rel="stylesheet">
 <style>
-    .profile-wrap { padding: 30px 15px 60px; background: #faf6f0; }
+    .profile-wrap { padding: 130px 15px 60px; background: #faf6f0; position: relative; z-index: 1; }
     .profile-card { background: #fff; border-radius: 14px; box-shadow: 0 4px 14px rgba(43,28,21,.08); overflow: hidden; }
     .profile-head { background: linear-gradient(135deg,#2b1c15,#5a3a24); color: #efe4d8; padding: 24px; text-align: center; }
     .profile-avatar { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 4px solid #d9a05b; background: #efe4d8; }

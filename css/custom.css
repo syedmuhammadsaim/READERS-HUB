@@ -87,6 +87,7 @@ html {
     background: linear-gradient(90deg, #2b1c15 0%, #3d281b 55%, #5a3a24 100%) !important;
     border-bottom: 2px solid #d9a05b;
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1030;
 }
 
 .mainmenu__nav .meninmenu li a,
