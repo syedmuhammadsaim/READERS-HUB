@@ -56,6 +56,51 @@
     max-height: 46px;
 }
 
+/* Header: solid brown bar, white menu and icons */
+.header__area,
+.header__area.sticky__header.is-sticky,
+.header__area.oth-page.header__absolute {
+    background: linear-gradient(90deg, #2b1c15 0%, #3d281b 55%, #5a3a24 100%) !important;
+    border-bottom: 2px solid #d9a05b;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+.mainmenu__nav .meninmenu li a,
+.oth-page .mainmenu__nav .meninmenu li a,
+.is-sticky .mainmenu__nav .meninmenu li a {
+    color: #fff !important;
+}
+
+.mainmenu__nav .meninmenu li a:hover,
+.oth-page .mainmenu__nav .meninmenu li a:hover,
+.is-sticky .mainmenu__nav .meninmenu li a:hover {
+    color: #e3a15f !important;
+}
+
+.header__area .header__sidebar__right > li.shop_search > a,
+.header__area.oth-page .header__sidebar__right > li.shop_search > a,
+.header__area.sticky__header.is-sticky .header__sidebar__right > li.shop_search > a {
+    background-image: url("../images/icons/search_white.png") !important;
+}
+
+.header__area .header__sidebar__right > li.shopcart > a,
+.header__area.oth-page .header__sidebar__right > li.shopcart > a,
+.header__area.sticky__header.is-sticky .header__sidebar__right > li.shopcart > a {
+    background-image: url("../images/icons/cart_white.png") !important;
+}
+
+.header__area .header__sidebar__right > li.wishlist > a,
+.header__area.oth-page .header__sidebar__right > li.wishlist > a,
+.header__area.sticky__header.is-sticky .header__sidebar__right > li.wishlist > a {
+    background-image: url("../images/icons/button-wishlist_white.png") !important;
+}
+
+.header__area .header__sidebar__right > li.setting__bar__icon > a,
+.header__area.oth-page .header__sidebar__right > li.setting__bar__icon > a,
+.header__area.sticky__header.is-sticky .header__sidebar__right > li.setting__bar__icon > a {
+    background-image: url("../images/icons/icon_setting_white.png") !important;
+}
+
 /* My Account dropdown card */
 .header__area .searchbar__content.setting__block {
     background: transparent;
