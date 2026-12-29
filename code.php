@@ -43,13 +43,18 @@ if (isset($_POST['signup_name'])) {
 if (isset($_POST['signin_email'])) {
   $email = $_POST['signin_email'];
   $password = sha1($_POST['signin_password']);
-  $sql = mysqli_query(connection(), "SELECT * FROM users WHERE email = '$email' && password = '$password' && role = 'user'");
+  $sql = mysqli_query(connection(), "SELECT * FROM users WHERE email = '$email' && password = '$password'");
   if (mysqli_num_rows($sql) > 0) {
     $data = mysqli_fetch_assoc($sql);
     //    update last login timestamp
     mysqli_query(connection(), "UPDATE users SET last_login = NOW() WHERE id = '$data[id]'");
-    $_SESSION['user'] = $email;
-    echo "success";
+    if ($data['role'] == 'admin') {
+      $_SESSION['username'] = $data['id'];
+      echo "admin";
+    } else {
+      $_SESSION['user'] = $email;
+      echo "success";
+    }
   } else {
     echo "failed";
   }

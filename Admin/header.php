@@ -3,7 +3,8 @@ session_start();
 include '../config.php';
 $website = mysqli_fetch_assoc(mysqli_query(connection(), "SELECT * FROM website WHERE id = '1'"));
 if (!isset($_SESSION['username'])) {
-    header('location:signin.php');
+    header('location:../user_signin.php');
+    exit;
 }
 $data = mysqli_fetch_assoc(mysqli_query(connection(), "SELECT * FROM users WHERE id = '$_SESSION[username]'"));
 ?>
