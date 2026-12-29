@@ -316,3 +316,87 @@ body {
     width: 44px;
     line-height: 44px;
 }
+/* ============ Warm cream + brown + gold palette ============ */
+#wrapper {
+    background: #faf6f0;
+}
+
+body {
+    color: #2a211c;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #2b1d16;
+}
+
+/* Page sections: cream background instead of pure white */
+section.bg--white,
+.wn__bestseller__area.bg--white,
+.wn_contact_area.bg--white,
+.wn__team__area.bg--white {
+    background: #faf6f0 !important;
+}
+
+.section__title--3 h2 {
+    color: #2b1d16;
+    letter-spacing: 1px;
+}
+
+.section__title--3 p {
+    color: #8a7868;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* Terracotta buttons everywhere */
+.contact-form-wrap .contact-btn button,
+button[type="submit"] {
+    background: #b5653a !important;
+    border-color: #b5653a !important;
+    color: #fff !important;
+}
+
+.contact-form-wrap .contact-btn button:hover,
+button[type="submit"]:hover {
+    background: #2b1d16 !important;
+    border-color: #2b1d16 !important;
+}
+
+/* Product cards: white cards with warm border on cream */
+.product .product__content {
+    background: #fff;
+    border-radius: 0 0 12px 12px;
+    border: 1px solid #f0e4d6;
+    border-top: 0;
+}
+
+.product .product__thumb {
+    border-radius: 12px 12px 0 0;
+}
+
+.product .product__content h4 a,
+.product .product__content h4 {
+    color: #2b1d16;
+}
+
+/* Breadcrumb banners: About + Contact */
+.ht__breadcrumb__area.bg-image--3,
+.bg-image--3 {
+    background-image: linear-gradient(rgba(43, 28, 21, 0.62), rgba(43, 28, 21, 0.62)), url(../Images/bg/about-banner.jpg) !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+}
+
+.ht__breadcrumb__area.bg-image--6,
+.bg-image--6 {
+    background-image: linear-gradient(rgba(43, 28, 21, 0.62), rgba(43, 28, 21, 0.62)), url(../Images/bg/contact-banner.jpg) !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+}
+
+.breadcrumb__inner .breadcrumb-title {
+    letter-spacing: 4px;
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+}
