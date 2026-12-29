@@ -1,5 +1,18 @@
 ﻿<?php include 'header.php';
 include 'body_start.php'; ?>
+<!-- Start breadcrumb area -->
+<div class="ht__breadcrumb__area bg-image--6">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="breadcrumb__inner text-center">
+                    <h2 class="breadcrumb-title">Contact Us</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- End breadcrumb area -->
 <!-- Start Contact Area -->
 <section class="wn_contact_area bg--white pt--80 pb--80">
     <div class="google__map pb--80">

@@ -165,6 +165,19 @@ margin-bottom: 20px;
 }
 
 </style>
+<!-- Start breadcrumb area -->
+<div class="ht__breadcrumb__area bg-image--3">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="breadcrumb__inner text-center">
+                    <h2 class="breadcrumb-title">About us</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- End breadcrumb area -->
 <!-- Start About Area -->
 <div class="about-us">
     <h1>About Us</h1>

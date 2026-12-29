@@ -3,6 +3,19 @@ include('header.php');
 include('body_start.php');
 ?>
 <link rel="stylesheet" href="css/main.css">
+<!-- Start breadcrumb area -->
+<div class="ht__breadcrumb__area bg-image--6 ">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12">
+        <div class="breadcrumb__inner text-center">
+          <h2 class="breadcrumb-title">Events</h2>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End breadcrumb area -->
 <!-- Start My Account Area -->
 <section class="my_account_area pt--80 pb--55 bg--white">
   <div class="container">
