@@ -56,6 +56,30 @@
     max-height: 46px;
 }
 
+/* Scrollbar: dark theme so no white line on the side */
+html {
+    scrollbar-color: #7a5538 #241812;
+    scrollbar-width: thin;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #241812;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #7a5538;
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #d9a05b;
+}
+
 /* Header: solid brown bar, white menu and icons */
 .header__area,
 .header__area.sticky__header.is-sticky,
