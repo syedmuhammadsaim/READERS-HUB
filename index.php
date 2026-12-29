@@ -59,7 +59,7 @@ include 'body_start.php';
         <!-- Start Single Tab Content -->
         <div class="furniture--4 border--round arrows_style owl-carousel owl-theme mt--50">
             <?php
-            $new = mysqli_query(connection(), "SELECT * FROM `books` ORDER BY `books`.`id` DESC LIMIT 6");
+            $new = mysqli_query(connection(), "SELECT * FROM `books` ORDER BY `books`.`id` DESC");
             foreach ($new as $n) {
             ?>
                 <!-- Start Single Product -->
@@ -174,7 +174,7 @@ include 'body_start.php';
                 <div class="product__indicator--4 arrows_style owl-carousel owl-theme">
                     <div class="single__product">
                         <?php
-                        $all = "SELECT * FROM books ORDER BY RAND() LIMIT 10";
+                        $all = "SELECT * FROM books ORDER BY RAND() ";
                         $result = mysqli_query(connection(), $all);
                         $i = 0;
                         foreach ($result as $n) {
@@ -241,7 +241,7 @@ include 'body_start.php';
                 <div class="product__indicator--4 arrows_style owl-carousel owl-theme">
                     <div class="single__product">
                         <?php
-                        $all = "SELECT * FROM books WHERE book_category = '$navs[0]' ORDER BY RAND() LIMIT 10";
+                        $all = "SELECT * FROM books WHERE book_category = '$navs[0]' ORDER BY RAND() ";
                         $result = mysqli_query(connection(), $all);
                         $i = 0;
                         foreach ($result as $n) {
@@ -308,7 +308,7 @@ include 'body_start.php';
                 <div class="product__indicator--4 arrows_style owl-carousel owl-theme">
                     <div class="single__product">
                         <?php
-                        $all = "SELECT * FROM books WHERE book_category = '$navs[1]' ORDER BY RAND() LIMIT 10";
+                        $all = "SELECT * FROM books WHERE book_category = '$navs[1]' ORDER BY RAND() ";
                         $result = mysqli_query(connection(), $all);
                         $i = 0;
                         foreach ($result as $n) {
@@ -375,7 +375,7 @@ include 'body_start.php';
                 <div class="product__indicator--4 arrows_style owl-carousel owl-theme">
                     <div class="single__product">
                         <?php
-                        $all = "SELECT * FROM books WHERE book_category = '$navs[2]' ORDER BY RAND() LIMIT 10";
+                        $all = "SELECT * FROM books WHERE book_category = '$navs[2]' ORDER BY RAND() ";
                         $result = mysqli_query(connection(), $all);
                         $i = 0;
                         foreach ($result as $n) {
@@ -442,7 +442,7 @@ include 'body_start.php';
                 <div class="product__indicator--4 arrows_style owl-carousel owl-theme">
                     <div class="single__product">
                         <?php
-                        $all = "SELECT * FROM books WHERE book_category = '$navs[2]' ORDER BY RAND() LIMIT 10";
+                        $all = "SELECT * FROM books WHERE book_category = '$navs[2]' ORDER BY RAND() ";
                         $result = mysqli_query(connection(), $all);
                         $i = 0;
                         foreach ($result as $n) {

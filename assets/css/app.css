@@ -3124,8 +3124,10 @@ input::placeholder {
 }
 
 body.bg-theme1 {
-  background-image: url(../../Images/main_images/bg2000.jpg);
-
+  background-image: linear-gradient(135deg, #2b1d16 0%, #5a3a24 50%, #8a5a32 100%);
+  background-color: #2b1d16;
+  background-size: cover;
+  background-attachment: fixed;
 }
 
 body.bg-theme2 {
