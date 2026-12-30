@@ -325,7 +325,7 @@ font-size: 22px;
                     your doorstep. From bestsellers and classics to self-help and children's books, every title is
                     hand-picked to help you read more and grow every day.</p>
                 <strong>Karachi Address</strong>
-                <p>Gulistan-e-Johar, Karachi, Pakistan</p>
+                <p>Karachi, Pakistan</p>
             </div>
         </div>
     </div>

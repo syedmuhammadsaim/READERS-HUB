@@ -448,9 +448,9 @@ CREATE TABLE `orders` (
 --
 
 INSERT INTO `orders` (`id`, `quantity`, `type`, `user_id`, `full_name`, `country`, `address`, `city`, `zip`, `phone`, `email`, `book_img`, `book_name`, `price`, `author`, `status`, `date_time`) VALUES
-(1, 1, 'hardcover', 'mohammadarsalanwarsi@gmail.com', 'Arsalan Warsi', 'PAKISTAN', 'Gulistan E Johar', 'Karachi', '75290', '+923150207265', 'mohammadarsalanwarsi@gmail.com', '51MDljSTrTL._SY445_SX342_.jpg', 'Alice\'s Adventures in Wonderland', '1500', 'Lewis Carroll', 'Cancelled', '2024-11-17 22:41:43'),
-(2, 1, 'pdf', 'mohammadarsalanwarsi@gmail.com', 'Arsalan Warsi', 'PAKISTAN', 'Gulistan E Johar', 'Karachi', '75290', '+923150207265', 'mohammadarsalanwarsi@gmail.com', '51MDljSTrTL._SY445_SX342_.jpg', 'Alice\'s Adventures in Wonderland', '500', 'Lewis Carroll', 'payment pending', '2024-11-17 22:41:47'),
-(3, 1, 'pdf', 'mohammadarsalanwarsi@gmail.com', 'Arsalan Warsi', 'PAKISTAN', 'Gulistan E Johar', 'Karachi', '75290', '+923150207265', 'mohammadarsalanwarsi@gmail.com', '51MDljSTrTL._SY445_SX342_.jpg', 'Alice\'s Adventures in Wonderland', '500', 'Lewis Carroll', 'delivered', '2024-11-18 06:55:59');
+(1, 1, 'hardcover', 'mohammadarsalanwarsi@gmail.com', 'Arsalan Warsi', 'PAKISTAN', 'Karachi', 'Karachi', '75290', '+923150207265', 'mohammadarsalanwarsi@gmail.com', '51MDljSTrTL._SY445_SX342_.jpg', 'Alice\'s Adventures in Wonderland', '1500', 'Lewis Carroll', 'Cancelled', '2024-11-17 22:41:43'),
+(2, 1, 'pdf', 'mohammadarsalanwarsi@gmail.com', 'Arsalan Warsi', 'PAKISTAN', 'Karachi', 'Karachi', '75290', '+923150207265', 'mohammadarsalanwarsi@gmail.com', '51MDljSTrTL._SY445_SX342_.jpg', 'Alice\'s Adventures in Wonderland', '500', 'Lewis Carroll', 'payment pending', '2024-11-17 22:41:47'),
+(3, 1, 'pdf', 'mohammadarsalanwarsi@gmail.com', 'Arsalan Warsi', 'PAKISTAN', 'Karachi', 'Karachi', '75290', '+923150207265', 'mohammadarsalanwarsi@gmail.com', '51MDljSTrTL._SY445_SX342_.jpg', 'Alice\'s Adventures in Wonderland', '500', 'Lewis Carroll', 'delivered', '2024-11-18 06:55:59');
 
 -- --------------------------------------------------------
 
@@ -527,7 +527,7 @@ CREATE TABLE `user_details` (
 --
 
 INSERT INTO `user_details` (`id`, `user_id`, `phone`, `country`, `address`) VALUES
-(2, 13, '923150207265', 'Pakistan', 'Gulistan E Johar');
+(2, 13, '923150207265', 'Pakistan', 'Karachi');
 
 -- --------------------------------------------------------
 
@@ -554,7 +554,7 @@ CREATE TABLE `website` (
 --
 
 INSERT INTO `website` (`id`, `name`, `logo`, `email`, `phone`, `address`, `info`, `website_link`, `facebook`, `instagram`, `whatsapp`) VALUES
-(1, 'READERS-HUB', 'logo.png', 'readershub@gmail.com', '+92 (300) 123-4567', 'Gulistan-e-Johar, Karachi, Pakistan', 'Online bookstore in Karachi, Pakistan. Discover books, join events, and enjoy reading with us.', 'www.readershub.com', 'www.facebook.com/readershub', 'www.instagram.com/readershub', '+92 (300) 123-4567');
+(1, 'READERS-HUB', 'logo.png', 'readershub@gmail.com', '+92 (300) 123-4567', 'Karachi, Pakistan', 'Online bookstore in Karachi, Pakistan. Discover books, join events, and enjoy reading with us.', 'www.readershub.com', 'www.facebook.com/readershub', 'www.instagram.com/readershub', '+92 (300) 123-4567');
 
 --
 -- Indexes for dumped tables
