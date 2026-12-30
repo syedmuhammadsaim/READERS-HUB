@@ -5,6 +5,31 @@ include 'config.php';
 require __DIR__ . '/mail_helper.php';
 // mailer code
 
+// live search code
+if (isset($_POST['live_search'])) {
+  header('Content-Type: application/json');
+  $q = trim($_POST['live_search']);
+  if ($q === '') {
+    echo '[]';
+    exit;
+  }
+  $conn = connection();
+  $q = mysqli_real_escape_string($conn, $q);
+  $res = mysqli_query($conn, "SELECT id, book_name, book_author, book_category, book_price, after_discount_price, book_img1 FROM books WHERE book_name LIKE '%$q%' OR book_author LIKE '%$q%' OR book_category LIKE '%$q%' ORDER BY book_name ASC LIMIT 6");
+  $out = [];
+  while ($row = mysqli_fetch_assoc($res)) {
+    $out[] = [
+      'id' => $row['id'],
+      'name' => $row['book_name'],
+      'author' => $row['book_author'],
+      'price' => ($row['after_discount_price'] > 0 ? $row['after_discount_price'] : $row['book_price']),
+      'image' => 'Images/books_images/' . $row['book_img1']
+    ];
+  }
+  echo json_encode($out);
+  exit;
+}
+
 // user signup code 
 if (isset($_POST['signup_name'])) {
   $name = $_POST['signup_name'];

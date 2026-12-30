@@ -138,11 +138,12 @@
         <div class="brown--color box-search-content search_active block-bg close__top">
             <form id="search_mini_form" class="minisearch" action="#">
                 <div class="field__search">
-                    <input type="text" placeholder="Search entire store here...">
+                    <input type="text" id="live_search_input" placeholder="Search entire store here..." autocomplete="off">
                     <div class="action">
                         <a href="#"><i class="zmdi zmdi-search"></i></a>
                     </div>
                 </div>
+                <div id="live_search_results" class="live-search-results"></div>
             </form>
             <div class="close__wrap">
                 <span>close</span>

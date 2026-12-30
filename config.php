@@ -1,4 +1,10 @@
 <?php
+// Load this file only once, so connection() is never redeclared.
+if (defined('RH_CONFIG_LOADED')) {
+    return;
+}
+define('RH_CONFIG_LOADED', true);
+
 function connection()
 {
     $con = mysqli_connect("localhost", "root", "", "readers-hub");

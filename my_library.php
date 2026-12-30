@@ -2,7 +2,6 @@
 session_start();
 include 'header.php';
 include 'body_start.php';
-include 'config.php';
 
 if (!isset($_SESSION['user'])) {
     echo "<script>location.assign('user_signin.php');</script>";
